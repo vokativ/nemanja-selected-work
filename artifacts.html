@@ -93,7 +93,7 @@
             {
                 "@type": "CreativeWork",
                 "name": "Phone-based home agent",
-                "description": "Private prototype, not released: turns a spare or used Android phone or tablet into an always-on home for AI coding assistants (Codex, Claude Code and four others), running on subscriptions people already pay for and controlled from their everyday phone. Includes secure credential storage and automated tests that check the actual output, not the assistant's own report. Built with AI coding assistants; the owner makes the product decisions, architecture, review and testing."
+                "description": "Private prototype, not released: turns a spare or used Android phone or tablet into an always-on home for AI coding assistants (Codex, Claude Code and three others), running on subscriptions people already pay for and controlled from their everyday phone. Includes secure credential storage and automated tests that check the actual output, not the assistant's own report. Built with AI coding assistants; the owner makes the product decisions, architecture, review and testing."
             },
             {
                 "@type": "SoftwareApplication",
@@ -118,7 +118,7 @@
                 "url": "https://github.com/vokativ/grocery-shopping-redmart",
                 "codeRepository": "https://github.com/vokativ/grocery-shopping-redmart",
                 "applicationCategory": "ProductivityApplication",
-                "description": "Open-source AI agent that turns messy family whiteboard photos, voice notes, or shorthand lists into a prepared grocery cart on RedMart Singapore: it matches the list to the household's usual products and approved substitutes, fills the logged-in cart, checks it, and stops before checkout so a person pays; human-in-the-loop review throughout."
+                "description": "Open-source AI agent that turns messy family whiteboard photos, voice notes, or shorthand lists into a prepared grocery cart on RedMart Singapore: it matches the list to the household's usual products and approved substitutes, fills the logged-in cart, checks it, and stops before checkout so a person pays; human-in-the-loop review throughout. Also tracks RedMart prices and price history, and includes a FairPrice price-comparison experiment (FairPrice cart adds are off by default)."
             },
             {
                 "@type": "SoftwareSourceCode",
@@ -1323,7 +1323,7 @@
             <header class="artifact-header">
                 <div>
                     <h2>Phone-based home agent</h2>
-                    <p class="artifact-summary">Private prototype, not released: turns a spare or used Android phone or tablet into an always-on home for AI coding assistants (Codex, Claude Code and four others), running on subscriptions people already pay for and controlled from their everyday phone.</p>
+                    <p class="artifact-summary">Private prototype, not released: turns a spare or used Android phone or tablet into an always-on home for AI coding assistants (Codex, Claude Code and three others), running on subscriptions people already pay for and controlled from their everyday phone.</p>
                 </div>
                 <div class="artifact-actions">
                     <span class="tag">Private prototype</span>
@@ -1347,7 +1347,7 @@
                         </div>
                         <div class="detail-block block-extra">
                             <strong>What I built</strong>
-                            <p>A client app and a host app, an interface for sending tasks to the device, and secure credential storage, supporting six AI coding assistants: Codex, Claude Code, Antigravity, Pi, Oh My Pi, and Mistral Vibe. A second backend runs on Android's Linux VM. The hard parts were keeping sign-ins and credentials safe on an always-on device, running six different assistants reliably, and proving that work was actually done.</p>
+                            <p>A client app and a host app, an interface for sending tasks to the device, and secure credential storage, supporting five AI coding assistants: Codex, Claude Code, Antigravity, Pi, and Mistral Vibe. A second backend runs on Android's Linux VM. The hard parts were keeping sign-ins and credentials safe on an always-on device, running five different assistants reliably, and proving that work was actually done.</p>
                             <p>Built with AI coding assistants; I own the product decisions, architecture, review and testing. Quality is enforced by automated tests that check the actual output, not the assistant's own report.</p>
                         </div>
                         <div class="detail-block block-extra">
@@ -1365,7 +1365,7 @@
                     <ul class="effect-list">
                         <li class="effect-item">
                             <h4>Use what you already pay for</h4>
-                            <p>Runs six AI coding assistants on existing subscriptions, from your everyday phone.</p>
+                            <p>Runs five AI coding assistants on existing subscriptions, from your everyday phone.</p>
                         </li>
                         <li class="effect-item">
                             <h4>Checked on real output</h4>
@@ -1536,7 +1536,7 @@
                         </div>
                         <div class="detail-block block-extra">
                             <strong>Status &amp; Delivery</strong>
-                            <p>Open source (MIT) on GitHub at <a href="https://github.com/vokativ/grocery-shopping-redmart">vokativ/grocery-shopping-redmart</a>, in daily use at home since July 2026. It matches the list to the household's usual products and approved substitutes, fills the logged-in cart, checks it, and stops before checkout so delivery slot selection and payment always stay with a person; it pauses and hands control back when the shop asks for a verification check. Includes automated tests for list matching and review rendering.</p>
+                            <p>Open source (MIT) on GitHub at <a href="https://github.com/vokativ/grocery-shopping-redmart">vokativ/grocery-shopping-redmart</a>, in daily use at home since July 2026. It matches the list to the household's usual products and approved substitutes, fills the logged-in cart, checks it, and stops before checkout so delivery slot selection and payment always stay with a person; it pauses and hands control back when the shop asks for a verification check. Includes automated tests for list matching and review rendering. Since mid-November it also tracks RedMart prices and price history for the catalog, and a FairPrice price-comparison experiment checks catalog items against verified FairPrice substitutes (an experiment: FairPrice cart adds are off by default).</p>
                             <p>Hardening since then fixed two bugs found in real use (stale and over-broad cart reads), and the workflow has been tested across several AI coding assistants and models. I am looking for a few Singapore households to test it &mdash; open an issue on the repo if you would like to try it.</p>
                         </div>
                     </div>
