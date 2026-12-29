@@ -1,8 +1,15 @@
 (() => {
     "use strict";
 
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const caseCards = Array.from(document.querySelectorAll(".case-card"));
+    const isDesktop = window.matchMedia("(min-width: 861px)").matches;
+
+    /* Default <details> open on desktop, collapsed on mobile (works without JS too). */
+    if (isDesktop) {
+        document.querySelectorAll("details.case-details").forEach((d) => {
+            d.open = true;
+        });
+    }
 
     /* ----------------------------------------------------------------------
        Resolve deep links (supports legacy alias IDs like #phone-based-agent)
@@ -20,58 +27,27 @@
                     : target.closest(".case-card");
             }
             const aliasEl = document.querySelector(`[data-alias="${CSS.escape(raw)}"]`);
-            return aliasEl ? (aliasEl.classList.contains("case-card") ? aliasEl : aliasEl.closest(".case-card")) : null;
+            return aliasEl
+                ? (aliasEl.classList.contains("case-card") ? aliasEl : aliasEl.closest(".case-card"))
+                : null;
         } catch {
             return null;
         }
     };
 
-    const setCardOpen = (card, open) => {
-        if (!card) return;
-        card.classList.toggle("is-open", open);
-        const toggle = card.querySelector(".case-toggle");
-        if (toggle) {
-            toggle.setAttribute("aria-expanded", String(open));
-            toggle.textContent = open ? "Hide details" : "Read full case";
-        }
-    };
-
-    /* Mobile disclosure buttons */
-    document.querySelectorAll(".case-toggle").forEach((toggle) => {
-        toggle.addEventListener("click", () => {
-            const card = toggle.closest(".case-card");
-            if (!card) return;
-            const willOpen = !card.classList.contains("is-open");
-            setCardOpen(card, willOpen);
-            if (!willOpen) {
-                const header = card.querySelector(".case-card__header");
-                if (header) {
-                    header.scrollIntoView({
-                        behavior: prefersReducedMotion ? "auto" : "smooth",
-                        block: "nearest"
-                    });
-                }
-            }
-        });
-    });
-
-    /* Auto-open targeted case card on load & hashchange */
-    const handleHashTarget = (scrollIfAlias = false) => {
+    const handleHashTarget = () => {
         caseCards.forEach((c) => c.classList.remove("is-targeted"));
         const card = findCaseByHash();
         if (!card) return;
-        setCardOpen(card, true);
         card.classList.add("is-targeted");
-        if (scrollIfAlias) {
-            card.scrollIntoView({
-                behavior: prefersReducedMotion ? "auto" : "smooth",
-                block: "start"
-            });
+        const details = card.querySelector("details.case-details");
+        if (details) {
+            details.open = true;
         }
     };
 
-    handleHashTarget(false);
-    window.addEventListener("hashchange", () => handleHashTarget(false));
+    handleHashTarget();
+    window.addEventListener("hashchange", handleHashTarget);
 
     /* ----------------------------------------------------------------------
        Sticky Category Jump-Bar Scrollspy (artifacts.html)

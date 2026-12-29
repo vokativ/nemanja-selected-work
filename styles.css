@@ -267,10 +267,14 @@ code {
         gap: 6px;
     }
 
+    .press-brand--home .press-brand-text {
+        display: none;
+    }
+
     .press-brand-mark {
-        width: 22px;
-        height: 22px;
-        font-size: 0.62rem;
+        width: 24px;
+        height: 24px;
+        font-size: 0.66rem;
     }
 
     .press-nav a.hide-xs {
@@ -1579,33 +1583,198 @@ code {
     color: var(--muted);
 }
 
-/* Mobile Disclosure */
-.case-toggle {
-    display: none;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    width: 100%;
-    min-height: 44px;
-    border: 1.5px solid var(--rule);
+/* 2x2 Ruled Work Quad (Featured problems on homepage) */
+.work-quad {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-top: 1px solid var(--rule);
+    border-left: 1px solid var(--rule);
+}
+
+.work-quad__item {
+    padding: clamp(18px, 2.5vw, 24px);
+    border-right: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.work-quad__media {
+    border: 1px solid var(--rule-light);
+    padding: 4px;
     background: var(--paper);
+}
+
+.work-quad__media img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    background: var(--surface);
+}
+
+.work-quad__media--fill img {
+    object-fit: cover;
+    object-position: top center;
+}
+
+.work-quad__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.work-quad__body h3 {
+    margin: 5px 0 7px;
+    font-family: var(--font-slab);
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.15;
     color: var(--ink);
-    font-family: var(--font-sans);
-    font-size: 0.76rem;
+}
+
+.work-quad__body p {
+    font-size: 0.91rem;
+    line-height: 1.52;
+    color: var(--ink-2);
+    margin: 0;
+}
+
+.work-quad__body .inline-links {
+    margin-top: auto;
+    padding-top: 14px;
+}
+
+@media (max-width: 820px) {
+    .work-quad {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Quick Named Jump Strip on Artifacts */
+.quick-jump {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+    padding: 10px 0 0;
+    font-size: 0.78rem;
+    color: var(--muted);
+}
+
+.quick-jump strong {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink);
+}
+
+.quick-jump a {
+    color: var(--accent);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Native <details> Progressive Disclosure (works without JS) */
+.case-details {
+    margin-top: 14px;
+    border-top: 1px solid var(--rule-light);
+}
+
+.case-details > summary {
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 0 4px;
+    font-size: 0.74rem;
     font-weight: 800;
     letter-spacing: 0.07em;
     text-transform: uppercase;
+    color: var(--accent);
     cursor: pointer;
+    user-select: none;
 }
 
-.case-toggle::after {
-    content: "\25BE";
+.case-details > summary::-webkit-details-marker {
+    display: none;
 }
 
-.case-card.is-open .case-toggle::after {
-    content: "\25B4";
+.case-details > summary::before {
+    content: "+";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border: 1px solid var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    line-height: 1;
 }
 
+.case-details[open] > summary::before {
+    content: "\2212";
+}
+
+.case-details[open] > .case-prose {
+    margin-top: 10px;
+}
+
+.case-caveat {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 10px 0 0;
+}
+
+.case-caveat strong {
+    color: var(--ink);
+}
+
+/* Rapsodo Above-Fold Outcome List (replaces vanity count grid) */
+.rapsodo-compact {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.rapsodo-compact li {
+    padding-bottom: 10px;
+    border-bottom: 1px dotted var(--rule-dotted);
+    font-size: 0.86rem;
+    line-height: 1.44;
+    color: var(--ink-2);
+}
+
+.rapsodo-compact li:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+
+.rapsodo-compact strong {
+    display: block;
+    font-family: var(--font-slab);
+    font-size: 1.05rem;
+    color: var(--accent);
+    margin-bottom: 1px;
+}
+
+.disclosure-line {
+    margin: 12px 0 0;
+    font-size: 0.84rem;
+    color: var(--muted);
+}
+
+/* Copy link inline in footer */
+.case-footer-links .copy-link {
+    margin-left: auto;
+}
+
+/* Mobile Disclosure (no longer hides footer links or prose behind JS button) */
 @media (max-width: 860px) {
     .case-card__header {
         grid-template-columns: 1fr;
@@ -1622,22 +1791,8 @@ code {
         order: 0;
     }
 
-    .case-toggle {
-        display: inline-flex;
-        order: 5;
-    }
-
-    .case-card:not(.is-open) .case-prose,
-    .case-card:not(.is-open) .case-footer-links {
-        display: none;
-    }
-
-    .case-card.is-open .case-prose {
-        display: grid;
-    }
-
-    .case-card.is-open .case-footer-links {
-        display: flex;
+    .case-footer-links .copy-link {
+        margin-left: 0;
     }
 }
 
@@ -1942,6 +2097,11 @@ code {
     .container--narrow {
         max-width: none;
         padding: 0;
+    }
+
+    /* Also ensure details open when printing */
+    .case-details > .case-prose {
+        display: grid !important;
     }
 
     .cv-sheet {
