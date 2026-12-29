@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect width="64" height="64" rx="14" fill="#145348"/>
-  <text x="32" y="42" text-anchor="middle" fill="#F6F3EC" font-family="Georgia, 'Iowan Old Style', serif" font-size="27" font-weight="600" letter-spacing="-0.5">NG</text>
+  <rect width="64" height="64" rx="2" fill="#111111"/>
+  <rect x="0" y="55" width="64" height="9" fill="#8A1C24"/>
+  <text x="32" y="38" text-anchor="middle" fill="#F4F4F0" font-family="Georgia, 'Rockwell', serif" font-size="27" font-weight="700" letter-spacing="0.5">NG</text>
 </svg>
