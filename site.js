@@ -2,14 +2,9 @@
     "use strict";
 
     const caseCards = Array.from(document.querySelectorAll(".case-card"));
-    const isDesktop = window.matchMedia("(min-width: 861px)").matches;
 
-    /* Default <details> open on desktop, collapsed on mobile (works without JS too). */
-    if (isDesktop) {
-        document.querySelectorAll("details.case-details").forEach((d) => {
-            d.open = true;
-        });
-    }
+    /* Details panels stay collapsed by default across viewports for fast scanning;
+       they open on click or when targeted by a URL hash deep link. */
 
     /* ----------------------------------------------------------------------
        Resolve deep links (supports legacy alias IDs like #phone-based-agent)

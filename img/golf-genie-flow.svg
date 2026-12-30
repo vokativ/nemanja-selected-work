@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="gg-title gg-desc">
+  <title id="gg-title">Golf Genie — Sanitized Flow Reconstruction</title>
+  <desc id="gg-desc">Three-step flow showing plain-English question intake with an out-of-scope refusal, curated BigQuery SQL matching, and an auditable ~30-second answer table with synthetic values plus View SQL and Export CSV/Excel actions.</desc>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111"/>
+    </marker>
+    <style>
+      .sans { font-family: "Libre Franklin", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+      .slab { font-family: "Zilla Slab", Georgia, "Times New Roman", serif; }
+      .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Paper Sheet -->
+  <rect x="0" y="0" width="1200" height="540" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1198" height="538" fill="none" stroke="#111111" stroke-width="2"/>
+
+  <!-- Top Header Strip -->
+  <rect x="0" y="0" width="1200" height="54" fill="#F4F4F0"/>
+  <line x1="0" y1="54" x2="1200" y2="54" stroke="#111111" stroke-width="1.5"/>
+  <rect x="26" y="19" width="8" height="8" fill="#8A1C24"/>
+  <text x="44" y="31" class="sans" font-size="13.5" font-weight="800" letter-spacing="1.1" fill="#111111">GOLF GENIE &#183; SANITIZED FLOW RECONSTRUCTION (SYNTHETIC FIGURES)</text>
+  <text x="1174" y="31" text-anchor="end" class="mono" font-size="12" font-weight="600" letter-spacing="0.6" fill="#52524E">FASTAPI &#183; GEMINI &#183; BIGQUERY &#183; CLOUD RUN</text>
+
+  <!-- COLUMN 1: Plain-English Question -->
+  <g transform="translate(28, 84)">
+    <rect x="0" y="0" width="340" height="390" fill="#F4F4F0" stroke="#111111" stroke-width="1.5"/>
+    <rect x="0" y="0" width="340" height="4" fill="#111111"/>
+    <text x="22" y="32" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#8A1C24">STEP 01</text>
+    <text x="22" y="58" class="slab" font-size="21" font-weight="700" fill="#111111">Plain-English question</text>
+    <text x="22" y="79" class="sans" font-size="13" fill="#52524E">Colleagues in US, Turkey &amp; Singapore</text>
+
+    <!-- Box A: Supported -->
+    <rect x="20" y="102" width="300" height="114" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+    <rect x="20" y="102" width="300" height="24" fill="#111111"/>
+    <text x="32" y="118" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">SUPPORTED PATTERN</text>
+    <text x="34" y="152" class="sans" font-size="15.5" font-weight="700" fill="#111111">&#8220;Renewal rate for Q3 cohorts</text>
+    <text x="34" y="174" class="sans" font-size="15.5" font-weight="700" fill="#111111">by region?&#8221;</text>
+    <text x="34" y="199" class="mono" font-size="11" fill="#52524E">Matches curated subscription metric</text>
+
+    <!-- Box B: Out of Scope -->
+    <rect x="20" y="236" width="300" height="132" fill="#FFFFFF" stroke="#8A1C24" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="34" y="261" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8A1C24">OUT OF SCOPE &#183; REFUSED</text>
+    <text x="34" y="287" class="sans" font-size="14.5" font-weight="600" fill="#2A2A28">&#8220;Forecast next year&#8217;s retail</text>
+    <text x="34" y="307" class="sans" font-size="14.5" font-weight="600" fill="#2A2A28">margin&#8221;</text>
+    <line x1="34" y1="322" x2="306" y2="322" stroke="#C4C4BC" stroke-width="1"/>
+    <text x="34" y="341" class="sans" font-size="12" fill="#52524E">Outside curated BigQuery patterns.</text>
+    <text x="34" y="357" class="sans" font-size="12" fill="#52524E">Routes to analyst instead of guessing SQL.</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="368" y1="242" x2="424" y2="242" stroke="#111111" stroke-width="2" marker-end="url(#arrow-ink)"/>
+
+  <!-- COLUMN 2: Curated SQL & Pattern Layer -->
+  <g transform="translate(430, 84)">
+    <rect x="0" y="0" width="340" height="390" fill="#F4F4F0" stroke="#111111" stroke-width="1.5"/>
+    <rect x="0" y="0" width="340" height="4" fill="#111111"/>
+    <text x="22" y="32" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#8A1C24">STEP 02</text>
+    <text x="22" y="58" class="slab" font-size="21" font-weight="700" fill="#111111">Curated SQL layer</text>
+    <text x="22" y="79" class="sans" font-size="13" fill="#52524E">Analyst-verified query patterns</text>
+
+    <!-- SQL Code Block -->
+    <rect x="20" y="102" width="300" height="172" fill="#1A1A18" stroke="#111111" stroke-width="1.5"/>
+    <text x="34" y="126" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#E2626B">VISIBLE QUERY SENT TO BIGQUERY</text>
+    <line x1="34" y1="136" x2="306" y2="136" stroke="#3A3A36" stroke-width="1"/>
+    <text x="34" y="159" class="mono" font-size="12" fill="#F2F2EC">SELECT region, cohort_qtr,</text>
+    <text x="34" y="180" class="mono" font-size="12" fill="#F2F2EC">  ROUND(100.0 * renewed</text>
+    <text x="34" y="201" class="mono" font-size="12" fill="#F2F2EC">    / active, 1) AS rate_pct</text>
+    <text x="34" y="222" class="mono" font-size="12" fill="#D0D0C8">FROM curated.sub_cohorts</text>
+    <text x="34" y="243" class="mono" font-size="12" fill="#D0D0C8">WHERE cohort_qtr = '2025-Q3'</text>
+    <text x="34" y="264" class="mono" font-size="12" fill="#D0D0C8">GROUP BY 1, 2</text>
+
+    <!-- Warehouse Context Box -->
+    <rect x="20" y="290" width="300" height="78" fill="#FFFFFF" stroke="#C4C4BC" stroke-width="1"/>
+    <text x="34" y="314" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#111111">FOUNDATION</text>
+    <text x="34" y="336" class="sans" font-size="12.5" fill="#2A2A28">BigQuery warehouse: 3.5B+ rows across</text>
+    <text x="34" y="354" class="sans" font-size="12.5" fill="#2A2A28">16 domains (Dataform + Airflow, daily).</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="770" y1="242" x2="826" y2="242" stroke="#111111" stroke-width="2" marker-end="url(#arrow-ink)"/>
+
+  <!-- COLUMN 3: Auditable Answer -->
+  <g transform="translate(832, 84)">
+    <rect x="0" y="0" width="340" height="390" fill="#F4F4F0" stroke="#111111" stroke-width="1.5"/>
+    <rect x="0" y="0" width="340" height="4" fill="#8A1C24"/>
+    <text x="22" y="32" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#8A1C24">STEP 03 &#183; ~30 SEC</text>
+    <text x="22" y="58" class="slab" font-size="21" font-weight="700" fill="#111111">Auditable answer</text>
+    <text x="22" y="79" class="sans" font-size="13" fill="#52524E">Synthetic demo values</text>
+
+    <!-- Result Table -->
+    <rect x="20" y="102" width="300" height="162" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+    <rect x="20" y="102" width="300" height="32" fill="#E9E9E2"/>
+    <line x1="20" y1="134" x2="320" y2="134" stroke="#111111" stroke-width="1"/>
+    <text x="34" y="122" class="mono" font-size="11" font-weight="700" letter-spacing="0.6" fill="#111111">REGION</text>
+    <text x="306" y="122" text-anchor="end" class="mono" font-size="11" font-weight="700" letter-spacing="0.6" fill="#111111">RENEWAL %</text>
+
+    <text x="34" y="164" class="sans" font-size="14.5" font-weight="600" fill="#111111">North America</text>
+    <text x="306" y="164" text-anchor="end" class="mono" font-size="14.5" font-weight="700" fill="#111111">68.4%</text>
+    <line x1="34" y1="178" x2="306" y2="178" stroke="#C4C4BC" stroke-width="1" stroke-dasharray="3,3"/>
+
+    <text x="34" y="206" class="sans" font-size="14.5" font-weight="600" fill="#111111">APAC</text>
+    <text x="306" y="206" text-anchor="end" class="mono" font-size="14.5" font-weight="700" fill="#111111">64.9%</text>
+    <line x1="34" y1="220" x2="306" y2="220" stroke="#C4C4BC" stroke-width="1" stroke-dasharray="3,3"/>
+
+    <text x="34" y="248" class="sans" font-size="14.5" font-weight="600" fill="#111111">EMEA</text>
+    <text x="306" y="248" text-anchor="end" class="mono" font-size="14.5" font-weight="700" fill="#111111">61.2%</text>
+
+    <!-- Action Chips -->
+    <rect x="20" y="282" width="114" height="36" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+    <text x="77" y="305" text-anchor="middle" class="sans" font-size="12" font-weight="800" letter-spacing="0.5" fill="#111111">VIEW SQL</text>
+
+    <rect x="146" y="282" width="174" height="36" fill="#8A1C24"/>
+    <text x="233" y="305" text-anchor="middle" class="sans" font-size="12" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">EXPORT CSV / EXCEL</text>
+
+    <!-- Bottom Caption inside Column -->
+    <text x="22" y="344" class="sans" font-size="12" fill="#52524E">Replaces multi-day wait on one analyst</text>
+    <text x="22" y="361" class="sans" font-size="12" fill="#52524E">in Singapore; teams audit SQL + rows.</text>
+  </g>
+
+  <!-- Footer Strip -->
+  <line x1="28" y1="496" x2="1172" y2="496" stroke="#C4C4BC" stroke-width="1"/>
+  <text x="28" y="518" class="sans" font-size="12" fill="#52524E">Sanitized diagram illustrating architecture &amp; guardrails. Numbers above are illustrative placeholders, not live Rapsodo data.</text>
+  <text x="1172" y="518" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#8A1C24">vokativ.github.io/nemanja-selected-work</text>
+</svg>

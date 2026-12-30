@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Selected Work — Nemanja Grujičić</title>
-    <meta name="description" content="Field-tested software, public repositories, and enterprise data &amp; AI turnarounds across Rapsodo, Google, and McKinsey.">
+    <meta name="description" content="Enterprise data and AI turnarounds at Rapsodo, public software and repositories, and earlier work at Google and McKinsey.">
     <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="canonical" href="https://vokativ.github.io/nemanja-selected-work/artifacts.html">
     <meta property="og:title" content="Selected Work — Nemanja Grujičić">
-    <meta property="og:description" content="Field-tested software, public repositories, and enterprise data &amp; AI turnarounds across Rapsodo, Google, and McKinsey.">
+    <meta property="og:description" content="Enterprise data and AI turnarounds at Rapsodo, public software and repositories, and earlier work at Google and McKinsey.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://vokativ.github.io/nemanja-selected-work/artifacts.html">
     <meta property="og:image" content="https://vokativ.github.io/nemanja-selected-work/img/og-card.png">
@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="Nemanja Grujičić — Selected Work">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Selected Work — Nemanja Grujičić">
-    <meta name="twitter:description" content="Field-tested software, public repositories, and enterprise data &amp; AI turnarounds across Rapsodo, Google, and McKinsey.">
+    <meta name="twitter:description" content="Enterprise data and AI turnarounds at Rapsodo, public software and repositories, and earlier work at Google and McKinsey.">
     <meta name="twitter:image" content="https://vokativ.github.io/nemanja-selected-work/img/og-card.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,7 @@
         "@type": "CollectionPage",
         "name": "Selected Work — Nemanja Grujičić",
         "url": "https://vokativ.github.io/nemanja-selected-work/artifacts.html",
-        "description": "Case notes covering public apps and repos, enterprise data and AI work at Rapsodo, and earlier work at Google and McKinsey.",
+        "description": "Case notes covering enterprise data and AI work at Rapsodo, public apps and repos, and earlier work at Google and McKinsey.",
         "creator": {
             "@type": "Person",
             "name": "Nemanja Grujičić",
@@ -40,6 +40,11 @@
             ]
         },
         "hasPart": [
+            { "@type": "CreativeWork", "name": "Company Data + AI Platform (Rapsodo)" },
+            { "@type": "SoftwareApplication", "name": "Golf Genie" },
+            { "@type": "CreativeWork", "name": "Customer Support AI Reset" },
+            { "@type": "CreativeWork", "name": "Security, Governance & Migration (Rapsodo)" },
+            { "@type": "CreativeWork", "name": "Company Office Metrics Display" },
             { "@type": "SoftwareApplication", "name": "Sminarium", "url": "https://sminarium.com/", "codeRepository": "https://github.com/vokativ/sminarium" },
             { "@type": "SoftwareApplication", "name": "ReelBrief", "url": "https://apps.microsoft.com/detail/9n6x3zpkld3q", "codeRepository": "https://github.com/vokativ/reelbrief" },
             { "@type": "SoftwareApplication", "name": "Adiufant", "url": "https://adiufant.com/" },
@@ -50,11 +55,6 @@
             { "@type": "SoftwareSourceCode", "name": "tern-file-paste", "codeRepository": "https://github.com/vokativ/tern-file-paste" },
             { "@type": "SoftwareSourceCode", "name": "The Premise Lab", "codeRepository": "https://github.com/vokativ/premise-lab" },
             { "@type": "SoftwareApplication", "name": "Korak do glasa", "codeRepository": "https://github.com/vokativ/glasanje" },
-            { "@type": "CreativeWork", "name": "Company Data + AI Platform (Rapsodo)" },
-            { "@type": "SoftwareApplication", "name": "Golf Genie" },
-            { "@type": "CreativeWork", "name": "Customer Support AI Reset" },
-            { "@type": "CreativeWork", "name": "Security & Governance (Rapsodo)" },
-            { "@type": "CreativeWork", "name": "Company Office Metrics Display" },
             { "@type": "CreativeWork", "name": "Google Magellan" },
             { "@type": "CreativeWork", "name": "McKinsey Business Tools and Workflows" }
         ]
@@ -86,35 +86,19 @@
                 <h1 class="masthead__title">Selected Work</h1>
             </div>
             <div class="dateline">
-                <span>Software Builds &amp; Company Case Notes</span>
+                <span>Company Case Notes &amp; Public Software</span>
                 <span class="dateline__accent">Updated December 2026</span>
-                <span class="dateline__links">
-                    <a href="index.html">&larr; Overview</a>
-                    <a href="print-friendly-cv.html">Print CV</a>
-                    <a href="https://github.com/vokativ/" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-                </span>
             </div>
-            <nav class="quick-jump" aria-label="Jump to project">
-                <strong>Jump to:</strong>
-                <a href="#sminarium">Sminarium</a>
-                <a href="#reelbrief">ReelBrief</a>
-                <a href="#adiufant">Adiufant</a>
-                <a href="#prepisi">Prepiši</a>
-                <a href="#redmart-grocery">RedMart</a>
-                <a href="#company-platform">Rapsodo Platform</a>
-                <a href="#golf-genie">Golf Genie</a>
-                <a href="#support-ai-reset">Support AI</a>
-            </nav>
         </div>
 
-        <!-- Sticky Category Bar -->
+        <!-- Single Sticky Category Bar -->
         <nav class="jump-bar" aria-label="Case study sections" style="margin-top:10px;">
             <div class="container jump-bar__inner">
-                <a href="#group-built" class="jump-pill is-active" aria-current="location">
-                    <span>Shipped Software</span>
+                <a href="#group-rapsodo" class="jump-pill is-active" aria-current="location">
+                    <span>Company Cases</span>
                 </a>
-                <a href="#group-rapsodo" class="jump-pill">
-                    <span>Company Cases (Rapsodo)</span>
+                <a href="#group-built" class="jump-pill">
+                    <span>Shipped Software</span>
                 </a>
                 <a href="#group-earlier" class="jump-pill">
                     <span>Google &amp; McKinsey</span>
@@ -123,7 +107,165 @@
         </nav>
 
         <!-- ================================================================
-             GROUP 1: Apps & Tools
+             GROUP 1: Company Cases (Rapsodo)
+             ================================================================ -->
+        <section class="case-group" id="group-rapsodo">
+            <div class="container">
+                <div class="section-heading-bar">
+                    <div>
+                        <p class="press-kicker">Company Case Studies &middot; Rapsodo &middot; 2023&ndash;Jun 2026</p>
+                        <h2>Data Platform, Internal AI &amp; Support Reset</h2>
+                    </div>
+                    <span class="status-tag">Sanitized private systems</span>
+                </div>
+
+                <!-- 1. Company Platform -->
+                <article class="case-card" id="company-platform">
+                    <header class="case-card__header">
+                        <div>
+                            <span class="status-tag">Sanitized &middot; Platform Rebuild</span>
+                            <h3>Company Data + AI Platform</h3>
+                            <p class="case-summary">The prior data team had left, jobs were brittle, and core numbers took 1&ndash;2 weeks and 3&ndash;5 people to assemble. I rebuilt the stack on GCP so leadership, finance, product, and support got daily self-serve reporting across 16 domains.</p>
+                        </div>
+                    </header>
+                    <div class="case-card__body">
+                        <div class="case-main">
+                            <div class="case-action-links">
+                                <a class="copy-link" href="#company-platform" data-copy-link aria-label="Copy link to Company Data + AI Platform">Copy link</a>
+                            </div>
+                            <details class="case-details">
+                                <summary>Architecture &amp; scope</summary>
+                                <div class="case-prose">
+                                    <div class="detail-block">
+                                        <strong class="detail-label">What changed</strong>
+                                        <p>Terraform-managed GCP using BigQuery (3.5B+ rows), Dataform models under version control with automated BigQuery assertions, Airflow/Cloud Composer, Apache Superset, and Cloud Functions. Put Shopify/NetSuite SKU controls across 1,100 historical SKUs to stop near-weekly sync failures that stalled ecommerce, middleware, and finance for a day. Supported executive and board reporting through a major operating turnaround.</p>
+                                    </div>
+                                </div>
+                            </details>
+                            <span class="case-stack-line">GCP &middot; BigQuery &middot; Dataform &middot; Airflow &middot; Superset &middot; Cloud Functions &middot; Terraform</span>
+                        </div>
+                        <aside class="case-visual">
+                            <div class="artifact-outcome">
+                                <h4>Before &amp; after rebuild</h4>
+                                <div class="compare-grid">
+                                    <div class="compare-cell">
+                                        <span class="compare-label">Manual pulls</span>
+                                        <strong class="compare-value">1&ndash;2 wk</strong>
+                                        <p>3&ndash;5 people assembling core metrics by hand.</p>
+                                    </div>
+                                    <div class="compare-cell compare-cell--after">
+                                        <span class="compare-label">Refresh cadence</span>
+                                        <strong class="compare-value">Daily</strong>
+                                        <p>16 business domains, 3.5B+ rows modeled.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </aside>
+                    </div>
+                </article>
+
+                <!-- 2. Golf Genie -->
+                <article class="case-card case-card--wide-media" id="golf-genie">
+                    <header class="case-card__header">
+                        <div>
+                            <span class="status-tag">Sanitized &middot; Internal Analytics App</span>
+                            <h3>Golf Genie: Conversational SQL</h3>
+                            <p class="case-summary">The entire company shared one analyst. US and Turkey teams waited days for Singapore to wake up to answer cohort or renewal questions. Golf Genie returned supported plain-English queries in ~30 seconds, showed the SQL it ran, and exported CSV/Excel.</p>
+                        </div>
+                    </header>
+                    <div class="case-card__body">
+                        <div class="case-visual">
+                            <figure class="photo-frame">
+                                <button type="button" class="media-trigger" data-lightbox data-full="img/golf-genie-flow.svg" data-title="Golf Genie — Sanitized Flow Reconstruction" data-caption="Illustrative architecture diagram using synthetic figures. Out-of-scope questions route back to an analyst instead of guessing SQL; supported questions return visible SQL and CSV/Excel exports.">
+                                    <img src="img/golf-genie-flow.svg" alt="Sanitized Golf Genie flow reconstruction showing plain-English question intake, out-of-scope refusal, curated BigQuery SQL layer, and ~30-second answer table with View SQL and Export CSV/Excel actions." width="1200" height="540">
+                                </button>
+                            </figure>
+                            <p class="photo-caption">Sanitized flow reconstruction with synthetic figures. Click to enlarge.</p>
+                        </div>
+                        <div class="case-main">
+                            <p>Built with FastAPI and Gemini on Cloud Run over curated BigQuery datasets and several dozen analyst-verified query patterns. Questions outside those curated patterns were refused and routed back to the analyst instead of guessing SQL; supported answers displayed the exact SQL and exported raw rows for audit before handoff to the team.</p>
+                            <div class="case-action-links">
+                                <a class="copy-link" href="#golf-genie" data-copy-link aria-label="Copy link to Golf Genie">Copy link</a>
+                            </div>
+                            <span class="case-stack-line">Gemini &middot; FastAPI &middot; Cloud Run &middot; BigQuery &middot; Verified SQL library</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Support AI Reset -->
+                <article class="case-card" id="support-ai-reset">
+                    <header class="case-card__header">
+                        <div>
+                            <span class="status-tag">Sanitized &middot; Vendor &amp; Workflow Reset</span>
+                            <h3>Customer Support AI Reset</h3>
+                            <p class="case-summary">A substantial support-AI contract had been bought without the workflow or training work to make it perform. I ended the contract, moved support from Salesforce views to Zendesk with a new partner, and sent Product a weekly summary of what customers reported across tickets, emails, and call transcripts.</p>
+                        </div>
+                    </header>
+                    <div class="case-card__body">
+                        <div class="case-main">
+                            <p>By handoff, roughly <strong>30% of incoming support tickets</strong> were handled by AI, while ambiguous or unknown cases routed directly to trained human agents. Weekly structured classification flagged emerging hardware and software issues earlier for Product and Engineering.</p>
+                            <div class="case-action-links">
+                                <a class="copy-link" href="#support-ai-reset" data-copy-link aria-label="Copy link to Support AI Reset">Copy link</a>
+                            </div>
+                            <span class="case-stack-line">Zendesk migration &middot; AI vendor reset &middot; Escalation design &middot; Ticket/email/call summaries</span>
+                        </div>
+                        <aside class="case-visual">
+                            <div class="artifact-outcome">
+                                <h4>At handoff</h4>
+                                <ul class="outcome-points">
+                                    <li><strong>~30% of incoming tickets</strong><span>Handled by AI after migrating to Zendesk with a new partner.</span></li>
+                                    <li><strong>Human escalation</strong><span>Unknown or ambiguous questions went to trained agents.</span></li>
+                                    <li><strong>Weekly issue summary</strong><span>Classified tickets, emails, and calls fed roadmap triage.</span></li>
+                                </ul>
+                            </div>
+                        </aside>
+                    </div>
+                </article>
+
+                <p class="subgroup-heading">Also at Rapsodo</p>
+
+                <!-- 4. Security & Governance -->
+                <article class="case-card case-card--compact" id="security-governance">
+                    <header class="case-card__header">
+                        <div>
+                            <span class="status-tag">Sanitized &middot; Infrastructure</span>
+                            <h3>Security, Governance &amp; Migration</h3>
+                            <p class="case-summary">Migrated Apache Superset v4&rarr;v5 onto Kubernetes (GKE) with Microsoft 365 SSO, dataset-scoped BigQuery IAM, custom RBAC roles, and verified restores &mdash; cutting stale API keys 5&times; while moving 100+ users without downtime.</p>
+                        </div>
+                    </header>
+                    <div class="case-card__body">
+                        <div class="case-main">
+                            <div class="case-action-links">
+                                <a class="copy-link" href="#security-governance" data-copy-link aria-label="Copy link to Security and Governance">Copy link</a>
+                            </div>
+                            <span class="case-stack-line">Kubernetes / GKE &middot; Superset v4&rarr;v5 &middot; M365 SSO &middot; RBAC &middot; Least-privilege IAM</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Office Metrics Display -->
+                <article class="case-card case-card--compact" id="office-metrics">
+                    <header class="case-card__header">
+                        <div>
+                            <span class="status-tag">Sanitized &middot; Live Ops</span>
+                            <h3>Company Office Metrics Display</h3>
+                            <p class="case-summary">A live TV-native dashboard displaying product usage, sales, support signals, and logistics across four global offices simultaneously &mdash; scaling from mobile to 4K Fire TVs running Amazon Silk, with URL parameters switching imperial and metric units automatically.</p>
+                        </div>
+                    </header>
+                    <div class="case-card__body">
+                        <div class="case-main">
+                            <div class="case-action-links">
+                                <a class="copy-link" href="#office-metrics" data-copy-link aria-label="Copy link to Office Metrics Display">Copy link</a>
+                            </div>
+                            <span class="case-stack-line">Bun &middot; TypeScript &middot; Canvas 2D &middot; WebSockets &middot; BigQuery</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             GROUP 2: Shipped Software & Public Repos
              ================================================================ -->
         <section class="case-group" id="group-built">
             <div class="container">
@@ -133,7 +275,7 @@
                     </div>
                 </div>
 
-                <!-- 1. Sminarium (preserves #phone-based-agent alias) -->
+                <!-- 6. Sminarium (preserves #phone-based-agent alias) -->
                 <article class="case-card case-card--wide-media" id="sminarium">
                     <span id="phone-based-agent" class="anchor-alias" data-alias="phone-based-agent" aria-hidden="true"></span>
                     <header class="case-card__header">
@@ -153,7 +295,7 @@
                             <p class="photo-caption">Emulator captures with test tasks and no real accounts. Click to enlarge.</p>
                         </div>
                         <div class="case-main">
-                            <p class="case-caveat"><strong>How data flows:</strong> Your two devices pair directly over home Wi-Fi or your own Tailscale network with no relay server in the middle. It is not offline: coding agents still send prompts to the AI providers you signed into. Browser takeover blocks typing only in password inputs and fields the page marks as one-time codes or card number, security code, or expiry; anything else you type stays visible to the agent, so don't enter sensitive information in the shared browser.</p>
+                            <p class="case-caveat"><strong>How data flows:</strong> Sminarium runs no relay server; connect directly over home Wi-Fi or your own Tailscale network. It is not offline: coding agents still send prompts to the AI providers you signed into. Browser takeover blocks typing only in password inputs and fields the page marks as one-time codes or card number, security code, or expiry; anything else you type stays visible to the agent, so don't enter sensitive information in the shared browser.</p>
                             <div class="case-action-links">
                                 <a href="https://sminarium.com/" target="_blank" rel="noopener noreferrer">sminarium.com &#8599;</a>
                                 <a href="https://play.google.com/store/apps/details?id=com.vulcanusholdings.phoneisenough" target="_blank" rel="noopener noreferrer">Google Play &#8599;</a>
@@ -183,7 +325,7 @@
                     </div>
                 </article>
 
-                <!-- 2. ReelBrief -->
+                <!-- 7. ReelBrief -->
                 <article class="case-card" id="reelbrief">
                     <header class="case-card__header">
                         <div>
@@ -194,7 +336,7 @@
                     </header>
                     <div class="case-card__body">
                         <div class="case-main">
-                            <p class="case-caveat"><strong>Where things run &amp; release split:</strong> Recording and transcription run locally on your computer with zero uploads or API bills (Linux and macOS optionally download local speech models); default Brief mode deletes the temporary video and drops a <code>.gitignore</code> inside <code>feedback/</code>. Windows ships on the Microsoft Store with ffmpeg and Whisper bundled. macOS Apple Silicon is still a signed/notarized <strong>v1.0.0</strong> DMG. Arch Linux is an unsigned <strong>v1.1.0</strong> preview whose release notes flag that live recording was not tested with that exact package.</p>
+                            <p class="case-caveat"><strong>Where things run &amp; release split:</strong> Recording and transcription run locally without uploads or API bills (Linux and macOS optionally download local speech models); default Brief mode deletes the temporary video and drops a <code>.gitignore</code> inside <code>feedback/</code>. Windows ships on the Microsoft Store with ffmpeg and Whisper bundled. macOS Apple Silicon is still a signed/notarized <strong>v1.0.0</strong> DMG. Arch Linux is an unsigned <strong>v1.1.0</strong> preview whose release notes flag that live recording was not tested with that exact package.</p>
                             <div class="case-action-links">
                                 <a href="https://apps.microsoft.com/detail/9n6x3zpkld3q" target="_blank" rel="noopener noreferrer">Windows Store &#8599;</a>
                                 <a href="https://github.com/vokativ/reelbrief/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Mac DMG (v1.0.0) &#8599;</a>
@@ -211,7 +353,7 @@
                                     </div>
                                     <div class="detail-block">
                                         <strong class="detail-label">How I built it</strong>
-                                        <p>Native macOS menu-bar app (Swift, ScreenCaptureKit, Apple on-device Speech) plus a cross-platform Windows/Linux app built on a shared Rust engine (<code>reelbrief-core</code>) with a Qt 6 UI and local <code>whisper.cpp</code> + <code>ffmpeg</code>. Press the flag shortcut or say &ldquo;flag this&rdquo; to pin moments; frame diffing crops before/after pairs around small flashes alongside a full-screen reference. Plug in an Android phone (<code>adb</code>/<code>scrcpy</code>) or boot an iOS Simulator on Mac to bundle synchronized device logs with each note. Optional click-step logging never records typing.</p>
+                                        <p>Native macOS menu-bar app (Swift, ScreenCaptureKit, Apple on-device Speech) plus a cross-platform Windows/Linux app built on a shared Rust engine (<code>reelbrief-core</code>) with a Qt 6 UI and local <code>whisper.cpp</code> + <code>ffmpeg</code>. Press the flag shortcut or say &ldquo;flag this&rdquo; to pin moments; frame diffing crops before/after pairs around small flashes alongside a full-screen reference. Plug in an Android phone (<code>adb</code>/<code>scrcpy</code>) or boot an iOS Simulator on Mac to bundle synchronized device logs with each note. Optional click-step logging (macOS and Windows) never records typing.</p>
                                     </div>
                                     <div class="detail-block">
                                         <strong class="detail-label">Status</strong>
@@ -223,21 +365,21 @@
                         </div>
                         <div class="case-visual">
                             <figure class="photo-frame">
-                                <button type="button" class="media-trigger" data-lightbox data-full="img/reelbrief-before-after.webp" data-title="ReelBrief — Disappearing Toast Diff" data-caption="Zoomed before/after frames around a brief 'Settings saved' toast plus the full-screen context image outlined in red.">
-                                    <img src="img/reelbrief-before-after.webp" alt="Zoomed before and after frames capturing a brief green Settings saved toast alongside the outlined whole-screen shot." width="1400" height="788">
-                                </button>
-                            </figure>
-                            <figure class="photo-frame">
                                 <button type="button" class="media-trigger" data-lightbox data-full="img/reelbrief-notes.webp" data-title="ReelBrief — Check Your Notes" data-caption="Three numbered notes, flagged badge, attached thumbnails, suggested note types, and Save &amp; Copy AI Prompt.">
                                     <img src="img/reelbrief-notes.webp" alt="ReelBrief Check Your Notes window showing three numbered notes and Save and Copy AI Prompt button." width="976" height="856">
                                 </button>
                             </figure>
-                            <p class="photo-caption">Top: catching a fleeting toast as a before/after pair. Bottom: reviewing notes before copying one prompt.</p>
+                            <figure class="photo-frame">
+                                <button type="button" class="media-trigger" data-lightbox data-full="img/reelbrief-before-after.webp" data-title="ReelBrief — Disappearing Toast Diff" data-caption="Zoomed before/after frames around a brief 'Settings saved' toast plus the full-screen context image outlined in red.">
+                                    <img src="img/reelbrief-before-after.webp" alt="Zoomed before and after frames capturing a brief green Settings saved toast alongside the outlined whole-screen shot." width="1400" height="788">
+                                </button>
+                            </figure>
+                            <p class="photo-caption">Top: reviewing notes before copying one prompt. Bottom: catching a fleeting toast as a before/after pair.</p>
                         </div>
                     </div>
                 </article>
 
-                <!-- 3. Adiufant -->
+                <!-- 8. Adiufant -->
                 <article class="case-card" id="adiufant">
                     <header class="case-card__header">
                         <div>
@@ -282,13 +424,13 @@
                     </div>
                 </article>
 
-                <!-- 4. Prepiši -->
+                <!-- 9. Prepiši -->
                 <article class="case-card" id="prepisi">
                     <header class="case-card__header">
                         <div>
                             <span class="status-tag status-tag--live">Chrome &middot; Firefox (desktop &amp; Android) &middot; Edge &middot; v1.1.0</span>
                             <h3>Prepiši</h3>
-                            <p class="case-summary">Read Serbian, Croatian, Bosnian, and Montenegrin web pages in the script (Latin &harr; Cyrillic) and pronunciation (Ekavian &harr; Ijekavian &harr; Ikavian beta) you prefer &mdash; completely offline with zero LLMs and zero network requests.</p>
+                            <p class="case-summary">Read Serbian, Croatian, Bosnian, and Montenegrin web pages in the script (Latin &harr; Cyrillic) and pronunciation (Ekavian &harr; Ijekavian &harr; Ikavian beta) you prefer &mdash; completely offline without LLMs or network requests.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
@@ -298,8 +440,8 @@
                                 <a href="https://chromewebstore.google.com/detail/prepi%C5%A1i/lgcbhfgbbjdhglmomlgkbeikcngjhikb" target="_blank" rel="noopener noreferrer">Chrome &#8599;</a>
                                 <a href="https://addons.mozilla.org/firefox/addon/prepisi-converter/" target="_blank" rel="noopener noreferrer">Firefox &#8599;</a>
                                 <a href="https://microsoftedge.microsoft.com/addons/detail/prepi%C5%A1i/idgdmkmmdemdhdkenlodijkljpbckool" target="_blank" rel="noopener noreferrer">Edge &#8599;</a>
+                                <a href="https://github.com/vokativ/prepisi/blob/main/docs/RELEASE_1.1.0.md" target="_blank" rel="noopener noreferrer">Release notes (v1.1.0) &#8599;</a>
                                 <a href="https://github.com/vokativ/prepisi" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-                                <a href="https://github.com/vokativ/prepisi/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy &#8599;</a>
                                 <a class="copy-link" href="#prepisi" data-copy-link aria-label="Copy link to Prepiši">Copy link</a>
                             </div>
                             <details class="case-details">
@@ -312,11 +454,11 @@
                                     <div class="detail-block">
                                         <strong class="detail-label">How I built it</strong>
                                         <p>A deterministic Manifest V3 extension grounded in reviewed linguistic sources (Matica srpska 2011 reference list, srLex/hrLex-derived inflections, and <em>Mići Princ</em> Ikavian attestations where 15 of 37 exact candidate lemmas passed human collision review). Refuses a blanket <code>e &rarr; ije</code> swap; keeps <em>Orange</em> the company intact while converting <em>orange</em>, and keeps 14 forms of Serbian <em>mesna</em> (&ldquo;of meat&rdquo;) untouched unless a local-council noun (<em>mesna zajednica</em>) follows. Handles 127 adapted loanwords, preserves forms/code/URLs/foreign spans, and highlights only dialect edits via native browser text ranges without rewriting HTML.</p>
-                                        <p>In v1.1.0, script-only tabs stopped loading the dialect files and stopped retaining converted text copies, cutting median extension-attributed retained heap on a 205 KB headless Chrome test fixture (5 runs) from 3.51 MB to 1.04 MB. Dialect tabs use a front-coded, delta-coded ~68 KB gzipped lexicon blob, dropping Ijekavian from 2.83 MB to 1.67 MB (including ArrayBuffers). Verified with offline unit/integration suites plus headless Chrome and Firefox DOM and extension smoke checks (a signed-Firefox auto-navigation retest remains open); GPL-3.0.</p>
+                                        <p>In v1.1.0, script-only tabs stopped loading dialect tables and retaining converted copies (3.51 MB &rarr; 1.04 MB median heap on one Chrome test fixture), and a signed-Firefox auto-navigation retest remains open; GPL-3.0.</p>
                                     </div>
                                 </div>
                             </details>
-                            <span class="case-stack-line">Manifest V3 &middot; Deterministic lexicon &middot; Front-coded blob &middot; Zero-dep Node packager &middot; GPL-3.0</span>
+                            <span class="case-stack-line">Manifest V3 &middot; Deterministic lexicon &middot; Front-coded blob &middot; Node packager &middot; GPL-3.0</span>
                         </div>
                         <div class="case-visual">
                             <figure class="photo-frame">
@@ -329,11 +471,11 @@
                     </div>
                 </article>
 
-                <!-- 5. RedMart Grocery Cart Helper -->
+                <!-- 10. RedMart Grocery Cart Helper -->
                 <article class="case-card" id="redmart-grocery">
                     <header class="case-card__header">
                         <div>
-                            <span class="status-tag">MIT &middot; Weekly household use since Jul 2026</span>
+                            <span class="status-tag">MIT &middot; In household use since Jul 2026</span>
                             <h3>RedMart Grocery Cart Helper</h3>
                             <p class="case-summary">Amazon Fresh exited Singapore, and our family already knew which eggs and detergent we buy. Photograph the whiteboard, dictate a list, or type shorthand; the agent matches our household YAML catalog, checks actual cart rows after reload, and stops before checkout.</p>
                         </div>
@@ -342,7 +484,8 @@
                         <div class="case-main">
                             <p class="case-caveat"><strong>What broke in real use:</strong> Clicking &ldquo;Add&rdquo; lied. One stale cart tab returned 14 rows when the real cart held 4; after reloading, the reader scraped 50+ recommendation links as groceries. A burst run triggered Lazada's Baxia slider challenge in a hidden background tab. The helper now keeps tabs foregrounded, paces clicks (~2 s), reloads before counting, reads <code>.cart-item</code> rows (and promotion groups during full audits), hands control back on any verification check, and never chooses delivery or pays.</p>
                             <div class="case-action-links">
-                                <a href="https://github.com/vokativ/grocery-shopping-redmart/blob/main/docs/tester-guide.md" target="_blank" rel="noopener noreferrer">Try the dry run (Tester Guide) &#8599;</a>
+                                <a href="https://github.com/vokativ/grocery-shopping-redmart/blob/main/docs/tester-guide.md" target="_blank" rel="noopener noreferrer">Setup &amp; dry-run guide &#8599;</a>
+                                <a href="https://github.com/vokativ/grocery-shopping-redmart/blob/main/docs/developer-guide.md#session-reliability-review-2026-10-18" target="_blank" rel="noopener noreferrer">Reliability notes &#8599;</a>
                                 <a href="https://github.com/vokativ/grocery-shopping-redmart/blob/main/docs/case-study.md" target="_blank" rel="noopener noreferrer">Case study &#8599;</a>
                                 <a href="https://github.com/vokativ/grocery-shopping-redmart" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
                                 <a class="copy-link" href="#redmart-grocery" data-copy-link aria-label="Copy link to RedMart Grocery Cart Helper">Copy link</a>
@@ -352,7 +495,7 @@
                                 <div class="case-prose">
                                     <div class="detail-block">
                                         <strong class="detail-label">Workflow</strong>
-                                        <p>Capture a whiteboard photo, voice note, or shorthand list from your phone (via ChatGPT Remote); browser actions run through the ChatGPT desktop app (or OMP Browser Relay / loopback CDP) on a Mac or Windows machine that stays awake and signed into RedMart. Family shorthand expands into exact SKUs, pack sizes, flavour mixes, and ranked substitutes.</p>
+                                        <p>Capture a whiteboard photo, voice note, or shorthand list from your phone (via ChatGPT Remote). Regular runs use the ChatGPT desktop app on an awake Mac or Windows machine signed into RedMart; OMP Browser Relay passed a reversible smoke test, while raw loopback CDP cart mutations remain unqualified. Family shorthand expands into exact SKUs, pack sizes, flavour mixes, and ranked substitutes.</p>
                                     </div>
                                     <div class="detail-block">
                                         <strong class="detail-label">FairPrice price-comparison study (17 Nov 2026)</strong>
@@ -360,7 +503,7 @@
                                     </div>
                                 </div>
                             </details>
-                            <span class="case-stack-line">YAML catalog &middot; Codex / OMP Browser Relay &middot; CDP &middot; Node.js &middot; MIT</span>
+                            <span class="case-stack-line">YAML catalog &middot; Codex / OMP Browser Relay &middot; Node.js &middot; MIT</span>
                         </div>
                         <div class="case-visual">
                             <div class="redmart-pair">
@@ -394,18 +537,18 @@
 
                 <p class="subgroup-heading">More Tools, Games &amp; Civic Archive</p>
 
-                <!-- 6. Spellweaver -->
+                <!-- 11. Spellweaver -->
                 <article class="case-card case-card--compact case-card--compact-media" id="spellweaver">
                     <header class="case-card__header">
                         <div>
                             <span class="status-tag">Public repo (no license file) &middot; Run locally</span>
                             <h3>Spellweaver</h3>
-                            <p class="case-summary">A calm 20-minute browser RPG for practicing four durable prompting habits without slide decks. Cast a sloppy spell at the dummy and the glass lanterns beside it crack &mdash; even a lucky miss fails the lesson if you never said what to protect.</p>
+                            <p class="case-summary">A calm browser RPG (intended 20-minute playthrough) for practicing four durable prompting habits without slide decks. Cast a sloppy spell at the dummy and the glass lanterns beside it crack &mdash; even a lucky miss fails the lesson if you never said what to protect.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
                         <div class="case-main">
-                            <p class="case-caveat"><strong>How to run &amp; privacy:</strong> There is no hosted play URL yet &mdash; clone the repo and run <code>npm install &amp;&amp; npm run dev</code> (Node 22; ~2 min setup after prerequisites, no account or API key needed for the offline deterministic simulator). Optional microphone input uses browser <code>SpeechRecognition</code> (which may send audio to the browser's recognition service), and optional live Gemini photo portraits send the photo to Gemini (never written to disk).</p>
+                            <p class="case-caveat"><strong>How to run &amp; privacy:</strong> There is no hosted play URL yet &mdash; clone the repo and run <code>npm install &amp;&amp; npm run dev</code> (Node 22; ~2-minute setup estimate after prerequisites, no account or API key needed for the offline deterministic simulator). Optional microphone input uses browser <code>SpeechRecognition</code> (which may send audio to the browser's recognition service), and optional live Gemini mode also sends spell text to Gemini for scoring and coaching (plus optional photo portraits, never written to disk).</p>
                             <p style="font-size:0.89rem;line-height:1.5;margin:10px 0 0;">Stage 1 teaches the four habits (Clear Goal, Context Pointing, Constraints &amp; Guardrails, Verification) while fading starter examples to none. Stage 2 introduces three helpers (Scout, Ward, Critic); Stage 3 tests multi-agent guardrails; Stage 4 pits them against the Hallucination Hydra and exports a PNG Mastery Badge.</p>
                             <div class="case-action-links">
                                 <a href="https://github.com/vokativ/spellweaver#quickstart-2-minutes" target="_blank" rel="noopener noreferrer">Run locally (GitHub) &#8599;</a>
@@ -424,13 +567,13 @@
                     </div>
                 </article>
 
-                <!-- 7. omp-model-roles -->
+                <!-- 12. omp-model-roles -->
                 <article class="case-card case-card--compact" id="omp-model-roles">
                     <header class="case-card__header">
                         <div>
                             <span class="status-tag">Public repo (no license file) &middot; Snapshot v51 (29 Dec 2026)</span>
                             <h3>omp-model-roles</h3>
-                            <p class="case-summary">Personal Oh My Pi role and fallback configuration (7 logins, 15 roles) published with owner-machine probes and a role-fit study attributing 2,263 of 2,343 subagent sessions from local usage logs.</p>
+                            <p class="case-summary">Personal Oh My Pi role and fallback configuration (7 logins, 15 roles) published with owner-machine probes and a role-fit study attributing 2,263 of 2,343 subagent transcripts from one machine across earlier configs through 7 Dec 2026.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
@@ -445,18 +588,18 @@
                     </div>
                 </article>
 
-                <!-- 8. tern-file-paste -->
+                <!-- 13. tern-file-paste -->
                 <article class="case-card case-card--compact" id="tern-file-paste">
                     <header class="case-card__header">
                         <div>
                             <span class="status-tag">MIT &middot; v0.3.2 verified &middot; v0.4.0 on main</span>
                             <h3>tern-file-paste</h3>
-                            <p class="case-summary">Copy files on your laptop, focus a remote Tern terminal or OMP pane, and press one shortcut. Tern connects over QUIC while file bytes stream over a separate OpenSSH connection into the pane &mdash; never reading file contents into Python memory and never pressing Enter.</p>
+                            <p class="case-summary">Copy files on your laptop, focus a remote Tern terminal or OMP pane, and press one shortcut. Tern connects over QUIC while file bytes upload over a separate OpenSSH connection to the remote filesystem, and Tern inserts the resulting remote paths into the pane without pressing Enter.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
                         <div class="case-main">
-                            <p class="case-caveat"><strong>Verification status:</strong> Prior <strong>v0.3.2</strong> desktop flows (macOS, Windows 11, Linux/Wayland &rarr; Ubuntu) were verified in actual use. On <strong>v0.4.0</strong> on <code>main</code> (bracketed single-image paste for <code>png/jpg/jpeg/gif/webp</code> and zero-config SSH target inference), transfer and OMP attachment were tested under tmux, while shortcut, status panel, and native-composer insertion inside Tern remain pending verification.</p>
+                            <p class="case-caveat"><strong>Verification status:</strong> Prior <strong>v0.3.2</strong> desktop flows (macOS, Windows 11, Linux/Wayland &rarr; Ubuntu) were verified in actual use. On <strong>v0.4.0</strong> on <code>main</code> (bracketed single-image paste for <code>png/jpg/jpeg/gif/webp</code> and SSH target inference), transfer and OMP attachment were tested under tmux, while shortcut, status panel, and native-composer insertion inside Tern remain pending verification.</p>
                             <div class="case-action-links">
                                 <a href="https://github.com/vokativ/tern-file-paste" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
                                 <a class="copy-link" href="#tern-file-paste" data-copy-link aria-label="Copy link to tern-file-paste">Copy link</a>
@@ -466,7 +609,7 @@
                     </div>
                 </article>
 
-                <!-- 9. The Premise Lab -->
+                <!-- 14. The Premise Lab -->
                 <article class="case-card case-card--compact" id="premise-lab">
                     <header class="case-card__header">
                         <div>
@@ -488,191 +631,24 @@
                     </div>
                 </article>
 
-                <!-- 10. Korak do glasa -->
+                <!-- 15. Korak do glasa -->
                 <article class="case-card case-card--compact" id="hocudaglasam">
                     <header class="case-card__header">
                         <div>
-                            <span class="status-tag">Apache-2.0 &middot; Archived after two 2026 Serbian elections</span>
+                            <span class="status-tag">Archived &middot; Two 2026 Serbian elections</span>
                             <h3>Korak do glasa</h3>
                             <p class="case-summary">Helped Serbians abroad generate their official overseas voter-registration request PDF inside the browser, using 221 mission/station entries (distinguishing public directory contacts from verified election addresses) and 16 follow-up email templates.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
                         <div class="case-main">
-                            <p class="case-caveat"><strong>Credits &amp; election cycles:</strong> Built on <strong>Luka Važić's</strong> 2020 codebase (<code>lvazic/glasanje</code>), continuing <strong>Bogdan Đukić's</strong> 2017 <code>glasajDijasporo</code> idea. BBC Serbian reported the authors' estimate that nearly 4,000 people registered through the 2020 version. In 2026 it ran for the parliamentary election (deadline 3 Oct, election &amp; first retirement <strong>25 Oct 2026</strong>), relaunched for the presidential election (deadline 5 Dec, election 27 Dec), and was retired again on <strong>7 Dec 2026</strong> so closed deadlines wouldn't look open. Forms stayed on the voter's own device.</p>
+                            <p class="case-caveat"><strong>Credits &amp; election cycles:</strong> Co-authored the 2020 project covered by BBC Serbian (authors estimated nearly 4,000 registrations) on <strong>Luka Važić's</strong> codebase (<code>lvazic/glasanje</code>), continuing <strong>Bogdan Đukić's</strong> 2017 <code>glasajDijasporo</code> idea. In 2026 it ran for the parliamentary election (deadline 3 Oct, election &amp; first retirement <strong>25 Oct 2026</strong>), relaunched for the presidential election (deadline 5 Dec, election 27 Dec), and was retired again on <strong>7 Dec 2026</strong> so closed deadlines wouldn't look open. Forms stayed on the voter's own device.</p>
                             <div class="case-action-links">
                                 <a href="https://github.com/vokativ/glasanje" target="_blank" rel="noopener noreferrer">GitHub archive &#8599;</a>
                                 <a href="https://www.bbc.com/serbian/lat/srbija-52769005" target="_blank" rel="noopener noreferrer">BBC Serbian (2020) &#8599;</a>
                                 <a class="copy-link" href="#hocudaglasam" data-copy-link aria-label="Copy link to Korak do glasa">Copy link</a>
                             </div>
                             <span class="case-stack-line">React &middot; Vite &middot; Client-side PDF &middot; PWA &middot; Fork of lvazic/glasanje</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- ================================================================
-             GROUP 2: Rapsodo
-             ================================================================ -->
-        <section class="case-group" id="group-rapsodo">
-            <div class="container">
-                <div class="section-heading-bar">
-                    <div>
-                        <p class="press-kicker">Company Case Studies &middot; Rapsodo &middot; 2023&ndash;Jun 2026</p>
-                        <h2>Data Platform, Internal AI &amp; Support Reset</h2>
-                    </div>
-                    <span class="status-tag">Sanitized private systems</span>
-                </div>
-
-                <!-- 11. Company Platform -->
-                <article class="case-card" id="company-platform">
-                    <header class="case-card__header">
-                        <div>
-                            <span class="status-tag">Sanitized &middot; Platform Rebuild</span>
-                            <h3>Company Data + AI Platform</h3>
-                            <p class="case-summary">The prior data team had left, jobs were brittle, and core numbers took 1&ndash;2 weeks and 3&ndash;5 people to assemble. I rebuilt the stack on GCP so leadership, finance, product, and support got daily self-serve reporting across 16 domains.</p>
-                        </div>
-                    </header>
-                    <div class="case-card__body">
-                        <div class="case-main">
-                            <div class="case-action-links">
-                                <a class="copy-link" href="#company-platform" data-copy-link aria-label="Copy link to Company Data + AI Platform">Copy link</a>
-                            </div>
-                            <details class="case-details">
-                                <summary>Architecture &amp; scope</summary>
-                                <div class="case-prose">
-                                    <div class="detail-block">
-                                        <strong class="detail-label">What changed</strong>
-                                        <p>Terraform-managed GCP using BigQuery (3.5B+ rows), Dataform models under version control with automated BigQuery assertions, Airflow/Cloud Composer, Apache Superset, and Cloud Functions. Put Shopify/NetSuite SKU controls across 1,100 historical SKUs to stop near-weekly sync failures that stalled ecommerce, middleware, and finance for a day. Supported executive and board reporting through a major operating turnaround.</p>
-                                    </div>
-                                </div>
-                            </details>
-                            <span class="case-stack-line">GCP &middot; BigQuery &middot; Dataform &middot; Airflow &middot; Superset &middot; Cloud Functions &middot; Terraform</span>
-                        </div>
-                        <aside class="case-visual">
-                            <div class="artifact-outcome">
-                                <h4>Turnaround to daily reporting</h4>
-                                <div class="compare-grid">
-                                    <div class="compare-cell">
-                                        <span class="compare-label">Manual pull</span>
-                                        <strong class="compare-value">1&ndash;2 wk</strong>
-                                        <p>3&ndash;5 people assembling core metrics by hand.</p>
-                                    </div>
-                                    <div class="compare-cell compare-cell--after">
-                                        <span class="compare-label">Daily self-serve</span>
-                                        <strong class="compare-value">Daily</strong>
-                                        <p>16 business domains, 3.5B+ rows modeled.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </aside>
-                    </div>
-                </article>
-
-                <!-- 12. Golf Genie -->
-                <article class="case-card" id="golf-genie">
-                    <header class="case-card__header">
-                        <div>
-                            <span class="status-tag">Sanitized &middot; Internal Analytics App</span>
-                            <h3>Golf Genie: Conversational SQL</h3>
-                            <p class="case-summary">The entire company shared one analyst. US and Turkey teams waited days for Singapore to wake up to answer cohort or renewal questions. Golf Genie returned supported plain-English queries in ~30 seconds, showed the SQL it ran, and exported CSV/Excel.</p>
-                        </div>
-                    </header>
-                    <div class="case-card__body">
-                        <div class="case-main">
-                            <p>Built with FastAPI and Gemini on Cloud Run over curated BigQuery datasets and several dozen analyst-verified query patterns. Displaying the SQL and exporting raw rows let colleagues audit the exact query and numbers behind every answer.</p>
-                            <div class="case-action-links">
-                                <a class="copy-link" href="#golf-genie" data-copy-link aria-label="Copy link to Golf Genie">Copy link</a>
-                            </div>
-                            <span class="case-stack-line">Gemini &middot; FastAPI &middot; Cloud Run &middot; BigQuery &middot; Verified SQL library</span>
-                        </div>
-                        <aside class="case-visual">
-                            <div class="artifact-outcome">
-                                <h4>Out of one analyst's queue</h4>
-                                <div class="compare-grid">
-                                    <div class="compare-cell">
-                                        <span class="compare-label">Analyst queue</span>
-                                        <strong class="compare-value">Days</strong>
-                                        <p>Single-analyst backlog across time zones.</p>
-                                    </div>
-                                    <div class="compare-cell compare-cell--after">
-                                        <span class="compare-label">App query</span>
-                                        <strong class="compare-value">~30 sec</strong>
-                                        <p>Visible SQL + CSV/Excel export.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </aside>
-                    </div>
-                </article>
-
-                <!-- 13. Support AI Reset -->
-                <article class="case-card" id="support-ai-reset">
-                    <header class="case-card__header">
-                        <div>
-                            <span class="status-tag">Sanitized &middot; Vendor &amp; Workflow Reset</span>
-                            <h3>Customer Support AI Reset</h3>
-                            <p class="case-summary">A substantial support-AI contract had been bought without the workflow or training work to make it perform. I ended the contract, moved support from Salesforce views to Zendesk with a new partner, and sent Product a weekly summary of what customers reported across tickets, emails, and call transcripts.</p>
-                        </div>
-                    </header>
-                    <div class="case-card__body">
-                        <div class="case-main">
-                            <p>By handoff, roughly <strong>30% of incoming support tickets</strong> were handled by AI, while ambiguous or unknown cases routed directly to trained human agents. Weekly structured classification flagged emerging hardware and software issues earlier for Product and Engineering.</p>
-                            <div class="case-action-links">
-                                <a class="copy-link" href="#support-ai-reset" data-copy-link aria-label="Copy link to Support AI Reset">Copy link</a>
-                            </div>
-                            <span class="case-stack-line">Zendesk migration &middot; AI vendor reset &middot; Escalation design &middot; Ticket/email/call summaries</span>
-                        </div>
-                        <aside class="case-visual">
-                            <div class="artifact-outcome">
-                                <h4>At handoff</h4>
-                                <ul class="outcome-points">
-                                    <li><strong>~30% of incoming tickets</strong><span>Handled by AI after migrating to Zendesk with a new partner.</span></li>
-                                    <li><strong>Human escalation</strong><span>Unknown or ambiguous questions went to trained agents.</span></li>
-                                    <li><strong>Weekly issue summary</strong><span>Classified tickets, emails, and calls fed roadmap triage.</span></li>
-                                </ul>
-                            </div>
-                        </aside>
-                    </div>
-                </article>
-
-                <p class="subgroup-heading">Also at Rapsodo</p>
-
-                <!-- 14. Security & Governance -->
-                <article class="case-card case-card--compact" id="security-governance">
-                    <header class="case-card__header">
-                        <div>
-                            <span class="status-tag">Sanitized &middot; Infrastructure</span>
-                            <h3>Security, Governance &amp; Production Discipline</h3>
-                            <p class="case-summary">Migrated Apache Superset v4&rarr;v5 onto Kubernetes (GKE) with Microsoft 365 SSO, dataset-scoped BigQuery IAM, custom RBAC roles, and verified restores &mdash; cutting stale API keys 5&times; while moving 100+ users without downtime.</p>
-                        </div>
-                    </header>
-                    <div class="case-card__body">
-                        <div class="case-main">
-                            <div class="case-action-links">
-                                <a class="copy-link" href="#security-governance" data-copy-link aria-label="Copy link to Security and Governance">Copy link</a>
-                            </div>
-                            <span class="case-stack-line">Kubernetes / GKE &middot; Superset v4&rarr;v5 &middot; M365 SSO &middot; RBAC &middot; Least-privilege IAM</span>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 15. Office Metrics Display -->
-                <article class="case-card case-card--compact" id="office-metrics">
-                    <header class="case-card__header">
-                        <div>
-                            <span class="status-tag">Sanitized &middot; Live Ops</span>
-                            <h3>Company Office Metrics Display</h3>
-                            <p class="case-summary">A live TV-native dashboard displaying product usage, sales, support signals, and logistics across four global offices simultaneously &mdash; scaling from mobile to 4K Fire TVs running Amazon Silk, with URL parameters switching imperial and metric units automatically.</p>
-                        </div>
-                    </header>
-                    <div class="case-card__body">
-                        <div class="case-main">
-                            <div class="case-action-links">
-                                <a class="copy-link" href="#office-metrics" data-copy-link aria-label="Copy link to Office Metrics Display">Copy link</a>
-                            </div>
-                            <span class="case-stack-line">Bun &middot; TypeScript &middot; Canvas 2D &middot; WebSockets &middot; BigQuery</span>
                         </div>
                     </div>
                 </article>

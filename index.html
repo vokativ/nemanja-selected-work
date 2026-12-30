@@ -89,124 +89,127 @@
         <!-- Front-Page Spread -->
         <section class="press-section">
             <div class="container front-grid">
-                <div class="front-hero">
-                    <h2 class="deck-title">Eighteen years fixing messy business problems. Now I ship the software that solves them.</h2>
-                    <p class="standfirst">I work like a forward deployed engineer: embed with operators, find where a workflow actually breaks, and build the software that fixes it. After eighteen years solving operational and commercial problems across McKinsey, Google, a startup I co-founded, Aspire, and Rapsodo, AI-assisted engineering lets me go hands-on end to end &mdash; from cloud data platforms and internal AI tools to mobile, desktop, and browser apps.</p>
+                <div class="front-left">
+                    <div class="front-hero">
+                        <h2 class="deck-title">Eighteen years fixing messy business problems. Now I ship the software that solves them.</h2>
+                        <p class="standfirst">I embed with teams to find where operations, reporting, or support break &mdash; and build the software that fixes them. Across McKinsey, Google, a startup I co-founded, Aspire, and Rapsodo, that has meant tripling fintech KYC capacity, rebuilding a 16-domain GCP data platform, and shipping internal AI tools.</p>
 
-                    <div class="btn-row">
-                        <a class="btn btn--primary" href="https://www.linkedin.com/in/grujicicnemanja/" target="_blank" rel="noopener noreferrer">Message on LinkedIn &#8599;</a>
-                        <a class="btn btn--secondary" href="artifacts.html">See the work</a>
-                        <a class="btn btn--secondary" href="print-friendly-cv.html">Printable CV</a>
+                        <div class="btn-row">
+                            <a class="btn btn--primary" href="https://www.linkedin.com/in/grujicicnemanja/" target="_blank" rel="noopener noreferrer">Message on LinkedIn &#8599;</a>
+                            <a class="btn btn--secondary" href="artifacts.html#group-rapsodo">Company cases</a>
+                            <a class="btn btn--secondary" href="print-friendly-cv.html">Printable CV</a>
+                        </div>
+                    </div>
+
+                    <!-- Company Execution Lead: Rapsodo / Golf Genie -->
+                    <div class="front-lead-project">
+                        <p class="press-kicker">Embedded execution &middot; Rapsodo (2023&ndash;Jun 2026)</p>
+                        <h3>Rebuilt a broken data stack and shipped ~30-second self-serve SQL</h3>
+                        <p class="lead-summary">After the prior data team departed, pulling core metrics took 3&ndash;5 people 1&ndash;2 weeks by hand and US and Turkey teams waited days for one analyst in Singapore. I rebuilt the GCP platform across 16 business domains (3.5B+ rows) for daily refreshes, built Golf Genie so colleagues get answers with visible SQL and CSV/Excel export, and ended a failing support-AI contract to move to Zendesk (~30% of incoming tickets handled by AI by handoff).</p>
+
+                        <figure class="photo-frame">
+                            <button type="button" class="media-trigger" data-lightbox data-full="img/golf-genie-flow.svg" data-title="Golf Genie — Sanitized Flow Reconstruction" data-caption="Illustrative architecture diagram using synthetic figures. Out-of-scope questions route back to an analyst instead of guessing SQL; supported questions return visible SQL and CSV/Excel exports.">
+                                <img src="img/golf-genie-flow.svg" alt="Sanitized Golf Genie flow reconstruction showing plain-English question intake, out-of-scope refusal, curated BigQuery SQL layer, and ~30-second answer table with View SQL and Export CSV/Excel actions." width="1200" height="540">
+                            </button>
+                        </figure>
+                        <p class="photo-caption">Sanitized flow reconstruction using synthetic figures. Showing the generated SQL and refusing out-of-scope questions let teams verify numbers directly.</p>
+                        <div class="inline-links">
+                            <a href="artifacts.html#group-rapsodo">Read the company cases &rarr;</a>
+                            <a href="artifacts.html#golf-genie">Golf Genie &rarr;</a>
+                            <a href="artifacts.html#support-ai-reset">Support AI reset &rarr;</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Lead Project: plain-English explanation ABOVE screenshot -->
-                <div class="front-lead-project">
-                    <p class="press-kicker">Recent hands-on build</p>
-                    <span class="status-tag status-tag--live">Google Play (launched 24 Dec 2026) &middot; AGPL-3.0</span>
-                    <h3>Sminarium: put a spare Android phone to work for your coding agents</h3>
-                    <p class="lead-summary">Install the Android app on both devices: plug a spare Android 11+ ARM64 phone or tablet into the wall at home, run Claude Code, Codex, Antigravity, Pi, or Mistral Vibe there on the accounts you already pay for, and start tasks or take over the agent's browser from your daily phone. Your devices connect directly with no relay server in the middle; prompts still go to the AI providers you signed into.</p>
-
-                    <figure class="photo-frame">
-                        <button type="button" class="media-trigger" data-lightbox data-full="img/sminarium-screens.webp" data-title="Sminarium — Daily Phone and Spare Tablet" data-caption="Tasks sorted by whose move it is, model/effort sheet, live browser takeover with Give it back control, and the spare tablet dashboard. Test data, no real accounts.">
-                            <img src="img/sminarium-screens.webp" alt="Four Sminarium screens showing Tasks sorted by status, model picker sheet, live browser takeover with Give it back button, and spare tablet dashboard." width="1400" height="656">
-                        </button>
-                    </figure>
-                    <p class="photo-caption"><strong>Why the built-in browser exists:</strong> Claude Code generated an HTML report inside the phone, couldn't view it (Android blocked Chrome and <code>screencap</code>), and asked for screenshots. So I built an internal WebView browser it can photograph and click &mdash; with a takeover button for you.</p>
-                    <div class="inline-links">
-                        <a href="artifacts.html#sminarium">Full notes &rarr;</a>
-                        <a href="https://sminarium.com/" target="_blank" rel="noopener noreferrer">sminarium.com &#8599;</a>
-                        <a href="https://play.google.com/store/apps/details?id=com.vulcanusholdings.phoneisenough" target="_blank" rel="noopener noreferrer">Google Play &#8599;</a>
-                        <a href="https://github.com/vokativ/sminarium" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-                    </div>
-                </div>
-
-                <!-- Right Rail: Rapsodo Outcome First + How We Work + Career Ledger -->
-                <aside class="front-rail" aria-label="Rapsodo outcomes, ways to work together, and career summary">
+                <!-- Right Rail: Earlier Company Proof + Two Clear Ways to Work Together -->
+                <aside class="front-rail" aria-label="Earlier company results and ways to work together">
                     <div class="rail-box">
-                        <p class="press-kicker">Company track record &middot; 2008&ndash;2026</p>
-                        <h2>Problems fixed inside companies</h2>
+                        <p class="press-kicker">Company track record &middot; 2008&ndash;2023</p>
+                        <h2>Earlier company results</h2>
                         <ul class="rapsodo-compact">
                             <li>
-                                <strong>Data &amp; AI rebuild &mdash; Rapsodo (2023&ndash;26)</strong>
-                                Rebuilt a 16-domain GCP warehouse (3.5B+ rows) from 1&ndash;2 week manual pulls to daily self-serve; built ~30-second conversational SQL (Golf Genie); reset support AI (~30% of incoming tickets handled by AI).
+                                <strong>Aspire (2022&ndash;23) &mdash; 3&times; onboarding &amp; KYC capacity</strong>
+                                Tripled throughput across a 40-person regulated fintech team without adding headcount; cut failed verifications 30% and non-English onboarding time ~50%.
                             </li>
                             <li>
-                                <strong>3&times; regulated ops capacity &mdash; Aspire (2022&ndash;23)</strong>
-                                Tripled onboarding and KYC capacity across a 40-person fintech team without adding headcount; cut failed verifications 30% and non-English onboarding time ~50%.
-                            </li>
-                            <li>
-                                <strong>Zero-to-one business lines &mdash; Google &amp; Sama (2015&ndash;22)</strong>
+                                <strong>Google &amp; Sama (2015&ndash;22) &mdash; New business lines</strong>
                                 Co-built Google Magellan from 200+ interviews (payments pillar: 7 global partners, tens of millions supported); co-founded Sama ($1.1M pre-seed, 45-second WhatsApp KYC/CV workflow).
                             </li>
                             <li>
-                                <strong>Frameworks built to last &mdash; McKinsey (2008&ndash;15)</strong>
+                                <strong>McKinsey (2008&ndash;15) &mdash; Operational tools</strong>
                                 Built a commercial/SMB banking sales framework still in use 17 years later and an insurer cleanup tool removing 20% inactive or misallocated clients.
                             </li>
                         </ul>
-                        <a href="artifacts.html#group-rapsodo" style="display:inline-block;margin-top:10px;font-size:0.74rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;">Company case notes &rarr;</a>
+                        <a href="#experience" style="display:inline-block;margin-top:10px;font-size:0.74rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;">Full career &amp; CV &rarr;</a>
                     </div>
 
                     <div class="rail-box rail-box--ink">
                         <p class="press-kicker press-kicker--muted">How I help companies</p>
                         <ul class="eng-list">
                             <li>
-                                <strong>Forward Deployed &amp; Applied AI roles</strong>
-                                Forward Deployed Engineer, Solutions / Field Engineering, Applied AI Engineer, or Head of Data &amp; AI &mdash; partnering directly with executives and customers to scope fuzzy problems and ship working software.
-                                <a href="#experience">Career &amp; CV &rarr;</a>
+                                <strong>Full-time roles</strong>
+                                Forward Deployed Engineer, Solutions / Field Engineering, Applied AI Engineer, or Head of Data &amp; AI &mdash; working directly with executives and customers to diagnose messy workflows and ship software.
+                                <a href="print-friendly-cv.html">Printable CV &rarr;</a>
                             </li>
                             <li>
                                 <strong>Embedded builds &amp; audits (1&ndash;4 weeks)</strong>
-                                Drop into a broken reporting stack, stalled support-AI rollout, or repetitive manual workflow &mdash; diagnose the bottleneck with your team, ship a working prototype or production fix, and hand it over cleanly.
+                                Drop into a broken reporting stack, stalled support-AI rollout, or repetitive manual workflow &mdash; deliver a prioritized diagnosis, working prototype or production fix, and a handoff plan.
                                 <a href="artifacts.html#support-ai-reset">See the support-AI reset &rarr;</a>
                             </li>
-                            <li>
-                                <strong>Co-building &amp; pilots</strong>
-                                Open to collaborating on practical repeat-workflow software, or running a Singapore dry run of the RedMart grocery helper.
-                                <a href="https://github.com/vokativ/grocery-shopping-redmart/blob/main/docs/tester-guide.md" target="_blank" rel="noopener noreferrer">Try the RedMart dry run &#8599;</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="rail-box rail-box--ink">
-                        <p class="press-kicker press-kicker--muted">Career</p>
-                        <ul class="ledger">
-                            <li><a href="#role-vulcanus">Vulcanus Holdings</a><span>2026&ndash;Now</span></li>
-                            <li><a href="#role-rapsodo">Rapsodo</a><span>2023&ndash;26</span></li>
-                            <li><a href="#role-aspire">Aspire</a><span>2022&ndash;23</span></li>
-                            <li><a href="#role-sama">Sama (co-founder)</a><span>2019&ndash;22</span></li>
-                            <li><a href="#role-google">Google / YouTube</a><span>2015&ndash;19</span></li>
-                            <li><a href="#role-mckinsey">McKinsey &amp; Co.</a><span>2008&ndash;15</span></li>
                         </ul>
                     </div>
                 </aside>
             </div>
         </section>
 
-        <!-- Featured Projects: 2x2 Quad -->
+        <!-- Shipped Public Software: Sminarium Lead + 2x2 Quad -->
         <section class="press-section" id="featured">
             <div class="container">
                 <div class="section-heading-bar">
                     <div>
-                        <p class="press-kicker">Shipped tools &amp; public repos</p>
-                        <h2>More problems solved in software</h2>
-                        <p class="section-disclosure">I didn't code professionally between high school and Rapsodo; with AI coding assistants I now build hands-on and own the architecture, edge cases, and testing myself.</p>
+                        <p class="press-kicker">Inspectable public code &middot; 2025&ndash;2026</p>
+                        <h2>Recent software I've built</h2>
+                        <p class="section-disclosure">I came to software engineering through operations and product &mdash; returning to hands-on coding at Rapsodo and building with AI coding assistants. I own the problem framing, architecture, review, and verification; the code, <a href="https://github.com/vokativ/prepisi/blob/main/docs/PROJECT_STATUS.md" target="_blank" rel="noopener noreferrer">test records</a>, and known bugs are public.</p>
                     </div>
-                    <a class="section-link" href="artifacts.html">All cases &amp; archive &rarr;</a>
+                    <a class="section-link" href="artifacts.html#group-built">All shipped software &rarr;</a>
                 </div>
+
+                <!-- Lead Public Code Card: Sminarium -->
+                <article class="software-lead">
+                    <div class="software-lead__copy">
+                        <span class="status-tag status-tag--live">Google Play (launched 24 Dec 2026) &middot; AGPL-3.0</span>
+                        <h3>Sminarium: run coding agents on a spare Android phone</h3>
+                        <p>Put an old 64-bit Android phone or tablet plugged in at home to work running Claude Code, Codex, Antigravity, Pi, or Mistral Vibe on your existing subscriptions, controlled from your daily Android phone. Sminarium runs no relay server; connect directly over home Wi-Fi or your own Tailscale network (prompts still go to your chosen AI provider).</p>
+                        <p class="photo-caption" style="margin-top:10px;"><strong>Why the built-in browser exists:</strong> Claude Code generated an HTML report inside the phone, couldn't view it (Android blocked Chrome and <code>screencap</code>), and asked for screenshots. So I built an internal WebView browser it can photograph and click &mdash; with a takeover button for you.</p>
+                        <div class="inline-links" style="margin-top:14px;">
+                            <a href="artifacts.html#sminarium">Full notes &rarr;</a>
+                            <a href="https://sminarium.com/" target="_blank" rel="noopener noreferrer">sminarium.com &#8599;</a>
+                            <a href="https://play.google.com/store/apps/details?id=com.vulcanusholdings.phoneisenough" target="_blank" rel="noopener noreferrer">Google Play &#8599;</a>
+                            <a href="https://github.com/vokativ/sminarium" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                        </div>
+                    </div>
+                    <div>
+                        <figure class="photo-frame">
+                            <button type="button" class="media-trigger" data-lightbox data-full="img/sminarium-screens.webp" data-title="Sminarium — Daily Phone and Spare Tablet" data-caption="Tasks sorted by whose move it is, model/effort sheet, live browser takeover with Give it back control, and the spare tablet dashboard. Test data, no real accounts.">
+                                <img src="img/sminarium-screens.webp" alt="Four Sminarium screens showing Tasks sorted by status, model picker sheet, live browser takeover with Give it back button, and spare tablet dashboard." width="1400" height="656">
+                            </button>
+                        </figure>
+                        <p class="photo-caption">Emulator captures with test tasks and no real accounts. Click to enlarge.</p>
+                    </div>
+                </article>
 
                 <div class="work-quad">
                     <!-- 1. ReelBrief -->
                     <article class="work-quad__item">
                         <div class="work-quad__media">
-                            <button type="button" class="media-trigger" data-lightbox data-full="img/reelbrief-before-after.webp" data-title="ReelBrief — Catching a Disappearing Toast" data-caption="Zoomed before/after frames capturing a brief green 'Settings saved' toast alongside the full-screen reference with the changed area outlined in red.">
-                                <img src="img/reelbrief-before-after.webp" alt="ReelBrief zoomed before and after frames catching a brief Settings saved toast with the whole-screen context shot below." width="1400" height="788">
+                            <button type="button" class="media-trigger" data-lightbox data-full="img/reelbrief-notes.webp" data-title="ReelBrief — Check Your Notes" data-caption="Three numbered notes with flagged badge, attached thumbnails, suggested note types, and Save &amp; Copy AI Prompt.">
+                                <img src="img/reelbrief-notes.webp" alt="ReelBrief Check Your Notes window showing three numbered notes, thumbnails, suggested note types, and Save and Copy AI Prompt button." width="976" height="856">
                             </button>
                         </div>
                         <div class="work-quad__body">
-                            <span class="status-tag status-tag--live">MS Store &middot; Mac DMG (v1.0.0) &middot; Arch preview (v1.1.0)</span>
+                            <span class="status-tag status-tag--live">MS Store &middot; Mac DMG &middot; Arch preview</span>
                             <h3>ReelBrief</h3>
-                            <p>Hit record, click through your app and say what's wrong. When a toast flashes and vanishes, say &ldquo;flag this&rdquo; &mdash; ReelBrief keeps the frames before and after plus a numbered note you can send to a developer or AI. Runs locally with zero uploads or API bills.</p>
+                            <p>Hit record, click through your app and say what's wrong. When a toast flashes and vanishes, say &ldquo;flag this&rdquo; &mdash; ReelBrief keeps the frames before and after plus a numbered note you can send to a developer or AI. Runs locally without uploads or API bills.</p>
                             <div class="inline-links">
                                 <a href="artifacts.html#reelbrief">Notes &rarr;</a>
                                 <a href="https://apps.microsoft.com/detail/9n6x3zpkld3q" target="_blank" rel="noopener noreferrer">Windows Store &#8599;</a>
@@ -245,9 +248,9 @@
                             </button>
                         </div>
                         <div class="work-quad__body">
-                            <span class="status-tag status-tag--live">Chrome &middot; Firefox &middot; Edge (v1.1.0, zero LLMs)</span>
+                            <span class="status-tag status-tag--live">Chrome &middot; Firefox &middot; Edge</span>
                             <h3>Prepiši</h3>
-                            <p>Read Serbian, Croatian, Bosnian, and Montenegrin sites in your own script and pronunciation (Ikavian beta) with zero LLMs and zero network requests. Refuses blanket <code>e &rarr; ije</code> swaps: leaves <em>mesna</em> as meat unless a council noun follows, keeps brand names like <em>Orange</em> intact, and in v1.1 stops loading dialect tables on script-only tabs.</p>
+                            <p>Read Serbian, Croatian, Bosnian, and Montenegrin sites in your preferred script and pronunciation (Ikavian beta) completely offline without LLMs or network calls. Refuses blanket <code>e &rarr; ije</code> swaps: leaves <em>mesna</em> as meat unless a council noun follows, and keeps brand names like <em>Orange</em> intact.</p>
                             <div class="inline-links">
                                 <a href="artifacts.html#prepisi">Notes &rarr;</a>
                                 <a href="https://chromewebstore.google.com/detail/prepi%C5%A1i/lgcbhfgbbjdhglmomlgkbeikcngjhikb" target="_blank" rel="noopener noreferrer">Chrome &#8599;</a>
@@ -265,12 +268,12 @@
                             </button>
                         </div>
                         <div class="work-quad__body">
-                            <span class="status-tag">MIT &middot; Weekly household use since Jul 2026</span>
+                            <span class="status-tag">MIT &middot; In household use since Jul 2026</span>
                             <h3>RedMart Grocery Cart Helper</h3>
-                            <p>When Amazon Fresh left Singapore, we stopped searching for the same eggs and detergent every week. Snap the whiteboard; the helper matches our usual items, reloads the cart to verify real rows, and stops before checkout. On a Nov 17 check of 69 comparable regular items (of 94 in our catalog), FairPrice cost S$87 more (+15.8%) once we had to buy its whole pack sizes.</p>
+                            <p>When Amazon Fresh left Singapore, we stopped searching for the same eggs and detergent each shop. Snap the whiteboard; the helper matches our usual items, reloads the cart to verify real rows, and stops before checkout. A Nov 17 check of 69 comparable regular items found FairPrice near parity per unit (+1.3%), but S$87 more (+15.8%) when forced to buy its whole pack sizes.</p>
                             <div class="inline-links">
                                 <a href="artifacts.html#redmart-grocery">Notes &rarr;</a>
-                                <a href="https://github.com/vokativ/grocery-shopping-redmart/blob/main/docs/tester-guide.md" target="_blank" rel="noopener noreferrer">Try the RedMart dry run &#8599;</a>
+                                <a href="https://github.com/vokativ/grocery-shopping-redmart/blob/main/docs/tester-guide.md" target="_blank" rel="noopener noreferrer">Setup &amp; dry-run guide &#8599;</a>
                                 <a href="https://github.com/vokativ/grocery-shopping-redmart" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
                             </div>
                         </div>
@@ -279,24 +282,24 @@
 
                 <!-- Rest of the Public Repo Index -->
                 <div style="margin-top:26px;">
-                    <p class="press-kicker press-kicker--muted">More public repos &amp; earlier archives</p>
+                    <p class="press-kicker press-kicker--muted">More public repos</p>
                     <ul class="press-directory" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 36px;">
                         <li>
                             <a href="artifacts.html#spellweaver">
-                                <strong>Spellweaver <span>Run locally &middot; ~2 min setup</span></strong>
+                                <strong>Spellweaver <span>Run locally &middot; ~2 min estimate</span></strong>
                                 <p>Browser game teaching prompting without buzzwords: forget to say what to protect and your spell cracks the lanterns beside the dummy.</p>
                             </a>
                         </li>
                         <li>
                             <a href="artifacts.html#omp-model-roles">
-                                <strong>omp-model-roles <span>v51 &middot; 7-login config</span></strong>
-                                <p>Oh My Pi routing config backed by a 2,263-session usage study and owner-machine probes.</p>
+                                <strong>omp-model-roles <span>Multi-provider routing &middot; 7 logins</span></strong>
+                                <p>Oh My Pi routing config backed by a 2,263-transcript usage study and owner-machine probes.</p>
                             </a>
                         </li>
                         <li>
                             <a href="artifacts.html#tern-file-paste">
-                                <strong>tern-file-paste <span>v0.3.2 verified &middot; v0.4.0 on main</span></strong>
-                                <p>Tern plugin: streams local clipboard files over OpenSSH and inserts remote paths without pressing Enter.</p>
+                                <strong>tern-file-paste <span>MIT &middot; Tern terminal plugin</span></strong>
+                                <p>Tern plugin: uploads local clipboard files over OpenSSH and inserts remote paths without pressing Enter.</p>
                             </a>
                         </li>
                         <li>
@@ -309,12 +312,6 @@
                             <a href="artifacts.html#hocudaglasam">
                                 <strong>Korak do glasa <span>2026 &middot; Archived</span></strong>
                                 <p>Ran for Serbia's 2026 parliamentary and presidential elections, filling overseas voter forms on-device; retired Oct 25 and Dec 7.</p>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="artifacts.html#group-earlier">
-                                <strong>Google Magellan &amp; McKinsey <span>2008&ndash;2019</span></strong>
-                                <p>Payments pillar for Magellan (tens of millions supported) and banking/insurance tools clients kept using for years.</p>
                             </a>
                         </li>
                     </ul>
@@ -337,13 +334,13 @@
                     <div>
                         <article class="chronicle-role" id="role-vulcanus">
                             <div class="chronicle-head">
-                                <h3>Founder &amp; Forward Deployed AI Engineer</h3>
+                                <h3>Founder &amp; Product Engineer</h3>
                                 <span class="chronicle-date">2026 &ndash; Present &middot; Singapore</span>
                             </div>
-                            <p class="chronicle-org">Vulcanus Holdings, Inc. (independent company)</p>
+                            <p class="chronicle-org">Vulcanus Holdings, Inc.</p>
                             <ul>
-                                <li>Shipped <a href="artifacts.html#sminarium">Sminarium</a> (Google Play, AGPL-3.0) and <a href="artifacts.html#reelbrief">ReelBrief</a> (Windows Microsoft Store, macOS DMG v1.0.0, unsigned Arch preview v1.1.0), plus <a href="artifacts.html#adiufant">Adiufant</a> (started as a side project in early 2025 while at Rapsodo) and <a href="artifacts.html#prepisi">Prepiši v1.1</a>.</li>
-                                <li>Built and published <a href="artifacts.html#redmart-grocery">RedMart Grocery Cart Helper</a>, <a href="artifacts.html#spellweaver">Spellweaver</a>, <a href="artifacts.html#omp-model-roles">omp-model-roles</a>, <a href="artifacts.html#tern-file-paste">tern-file-paste</a> (v0.3.2 verified; v0.4.0 on main), and <a href="artifacts.html#premise-lab">The Premise Lab</a>; rebuilt <a href="artifacts.html#hocudaglasam">Korak do glasa</a> for two 2026 Serbian elections.</li>
+                                <li>Shipped <a href="artifacts.html#sminarium">Sminarium</a> (Google Play, AGPL-3.0) and <a href="artifacts.html#reelbrief">ReelBrief</a> (Windows Microsoft Store, macOS DMG, unsigned Arch preview), plus <a href="artifacts.html#adiufant">Adiufant</a> (started as a side project in early 2025 while at Rapsodo) and <a href="artifacts.html#prepisi">Prepiši</a>.</li>
+                                <li>Built and published <a href="artifacts.html#redmart-grocery">RedMart Grocery Cart Helper</a>, <a href="artifacts.html#spellweaver">Spellweaver</a>, <a href="artifacts.html#omp-model-roles">omp-model-roles</a>, <a href="artifacts.html#tern-file-paste">tern-file-paste</a>, and <a href="artifacts.html#premise-lab">The Premise Lab</a>; rebuilt <a href="artifacts.html#hocudaglasam">Korak do glasa</a> for two 2026 Serbian elections.</li>
                             </ul>
                         </article>
 
