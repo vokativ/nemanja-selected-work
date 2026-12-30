@@ -125,7 +125,7 @@
                         <div>
                             <span class="status-tag">Sanitized &middot; Platform Rebuild</span>
                             <h3>Company Data + AI Platform</h3>
-                            <p class="case-summary">The prior data team had left, jobs were brittle, and core numbers took 1&ndash;2 weeks and 3&ndash;5 people to assemble. I rebuilt the stack on GCP so leadership, finance, product, and support got daily self-serve reporting across 16 domains.</p>
+                            <p class="case-summary">The prior data team had left, jobs were brittle, and core numbers took 1&ndash;2 weeks and 3&ndash;5 people to assemble. I personally architected and rebuilt the stack on GCP so leadership, finance, product, and support got daily self-serve reporting across 16 domains.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
@@ -183,11 +183,12 @@
                             <p class="photo-caption">Sanitized flow reconstruction with synthetic figures. Click to enlarge.</p>
                         </div>
                         <div class="case-main">
-                            <p>Built with FastAPI and Gemini on Cloud Run over curated BigQuery datasets and several dozen analyst-verified query patterns. Questions outside those curated patterns were refused and routed back to the analyst instead of guessing SQL; supported answers displayed the exact SQL and exported raw rows for audit before handoff to the team.</p>
+                            <p>I personally architected and built Golf Genie with FastAPI and Gemini on Cloud Run over curated BigQuery datasets. Questions outside curated patterns were refused and routed back to the analyst instead of guessing SQL; supported answers displayed the exact SQL and exported raw rows for audit.</p>
+                            <p class="case-caveat"><strong>What broke first &amp; why it lasted:</strong> Generic LLM SQL looked plausible and gave wrong answers. Years of team turnover across Shopify, Stripe, and internal engineering tables meant real business definitions did not match textbook schemas. After the first demo, I sat with our analyst, mapped the recurring weekly and quarterly leadership questions (~90% of analyst demand), and encoded 80&ndash;100 verified SQL queries built over the prior 18 months as grounding examples. Six months after my June 2026 handoff, my former manager confirmed the setup is still running reliably.</p>
                             <div class="case-action-links">
                                 <a class="copy-link" href="#golf-genie" data-copy-link aria-label="Copy link to Golf Genie">Copy link</a>
                             </div>
-                            <span class="case-stack-line">Gemini &middot; FastAPI &middot; Cloud Run &middot; BigQuery &middot; Verified SQL library</span>
+                            <span class="case-stack-line">Gemini &middot; FastAPI &middot; Cloud Run &middot; BigQuery &middot; 80&ndash;100 verified SQL patterns</span>
                         </div>
                     </div>
                 </article>
@@ -203,7 +204,7 @@
                     </header>
                     <div class="case-card__body">
                         <div class="case-main">
-                            <p>By handoff, roughly <strong>30% of incoming support tickets</strong> (hundreds of tickets) were handled by AI, while ambiguous or unknown cases routed directly to trained human agents. Weekly structured classification flagged emerging hardware and software issues earlier for Product and Engineering.</p>
+                            <p>By handoff, roughly <strong>30% of incoming support tickets</strong> (hundreds of tickets per week) were fully resolved by AI without a human agent, while ambiguous or unknown cases routed directly to trained human agents. Weekly structured classification flagged emerging hardware and software issues earlier for Product and Engineering.</p>
                             <div class="case-action-links">
                                 <a class="copy-link" href="#support-ai-reset" data-copy-link aria-label="Copy link to Support AI Reset">Copy link</a>
                             </div>
@@ -213,7 +214,7 @@
                             <div class="artifact-outcome">
                                 <h4>At handoff</h4>
                                 <ul class="outcome-points">
-                                    <li><strong>~30% of incoming tickets</strong><span>Hundreds of tickets handled by AI after migrating to Zendesk with a new partner.</span></li>
+                                    <li><strong>~30% of incoming tickets</strong><span>Hundreds of tickets per week fully resolved by AI after migrating to Zendesk with a new partner.</span></li>
                                     <li><strong>Human escalation</strong><span>Unknown or ambiguous questions went to trained agents.</span></li>
                                     <li><strong>Weekly issue summary</strong><span>Classified tickets, emails, and calls fed roadmap triage.</span></li>
                                 </ul>
@@ -541,20 +542,21 @@
                 <article class="case-card case-card--compact case-card--compact-media" id="spellweaver">
                     <header class="case-card__header">
                         <div>
-                            <span class="status-tag">Public repo (no license file) &middot; Run locally</span>
+                            <span class="status-tag">GPL-3.0 &middot; Run locally</span>
                             <h3>Spellweaver</h3>
                             <p class="case-summary">A calm browser RPG (intended 20-minute playthrough) for practicing four durable prompting habits without slide decks. Cast a sloppy spell at the dummy and the glass lanterns beside it crack &mdash; even a lucky miss fails the lesson if you never said what to protect.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
                         <div class="case-main">
-                            <p class="case-caveat"><strong>How to run &amp; privacy:</strong> There is no hosted play URL yet &mdash; clone the repo and run <code>npm install &amp;&amp; npm run dev</code> (Node 22; ~2-minute setup estimate after prerequisites, no account or API key needed for the offline deterministic simulator). Optional microphone input uses browser <code>SpeechRecognition</code> (which may send audio to the browser's recognition service), and optional live Gemini mode also sends spell text to Gemini for scoring and coaching (plus optional photo portraits, never written to disk).</p>
+                            <p class="case-caveat"><strong>How to run &amp; privacy:</strong> There is no hosted play URL yet (GitHub Pages hosts the overview and classroom guides) &mdash; clone the repo and run <code>npm install &amp;&amp; npm run dev</code> (Node 22; ~2-minute setup estimate after prerequisites, no account or API key needed for the offline deterministic simulator). Optional microphone input uses browser <code>SpeechRecognition</code> (which may send audio to the browser's recognition service), and optional live Gemini mode also sends spell text to Gemini for scoring and coaching (plus optional photo portraits, never written to disk).</p>
                             <p style="font-size:0.89rem;line-height:1.5;margin:10px 0 0;">Stage 1 teaches the four habits (Clear Goal, Context Pointing, Constraints &amp; Guardrails, Verification) while fading starter examples to none. Stage 2 introduces three helpers (Scout, Ward, Critic); Stage 3 tests multi-agent guardrails; Stage 4 pits them against the Hallucination Hydra and exports a PNG Mastery Badge.</p>
                             <div class="case-action-links">
+                                <a href="https://vokativ.github.io/spellweaver/" target="_blank" rel="noopener noreferrer">Guides &amp; docs &#8599;</a>
                                 <a href="https://github.com/vokativ/spellweaver#quickstart-2-minutes" target="_blank" rel="noopener noreferrer">Run locally (GitHub) &#8599;</a>
                                 <a class="copy-link" href="#spellweaver" data-copy-link aria-label="Copy link to Spellweaver">Copy link</a>
                             </div>
-                            <span class="case-stack-line">TypeScript &middot; React &middot; Express &middot; 2D Canvas &middot; Optional Gemini / Cloud Run</span>
+                            <span class="case-stack-line">TypeScript &middot; React &middot; Express &middot; 2D Canvas &middot; Optional Gemini / Cloud Run &middot; GPL-3.0</span>
                         </div>
                         <div class="case-visual">
                             <figure class="photo-frame">
@@ -571,7 +573,7 @@
                 <article class="case-card case-card--compact" id="omp-model-roles">
                     <header class="case-card__header">
                         <div>
-                            <span class="status-tag">Public repo (no license file) &middot; Snapshot v51 (29 Dec 2026)</span>
+                            <span class="status-tag">GPL-3.0 &middot; Snapshot v51 (29 Dec 2026)</span>
                             <h3>omp-model-roles</h3>
                             <p class="case-summary">Personal Oh My Pi role and fallback configuration (7 logins, 15 roles) published with owner-machine probes and a role-fit study attributing 2,263 of 2,343 subagent transcripts from one machine across earlier configs through 7 Dec 2026.</p>
                         </div>
@@ -583,7 +585,7 @@
                                 <a href="https://github.com/vokativ/omp-model-roles" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
                                 <a class="copy-link" href="#omp-model-roles" data-copy-link aria-label="Copy link to omp-model-roles">Copy link</a>
                             </div>
-                            <span class="case-stack-line">Oh My Pi &middot; YAML overlay &middot; Python probes &amp; log analysis</span>
+                            <span class="case-stack-line">Oh My Pi &middot; YAML overlay &middot; Python probes &amp; log analysis &middot; GPL-3.0</span>
                         </div>
                     </div>
                 </article>
@@ -623,7 +625,7 @@
                             <p style="font-size:0.89rem;margin:0;">Installable for Codex, Claude Code, Cursor, Antigravity, and Gemini Gems.</p>
                             <div class="case-action-links">
                                 <a href="https://github.com/vokativ/premise-lab" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
-                                <a href="https://gemini.google.com/gem/1q5LvzjQh-pSG5I9E5RAEZ4CgLtqNC1cR?usp=sharing" target="_blank" rel="noopener noreferrer">Gemini Gem &#8599;</a>
+                                <a href="https://gemini.google.com/gem/1q5LvzjQh-pSG5I9E5RAEZ4CgLtqNC1cR?usp=sharing" target="_blank" rel="noopener noreferrer">Gemini Gem (Google sign-in) &#8599;</a>
                                 <a class="copy-link" href="#premise-lab" data-copy-link aria-label="Copy link to The Premise Lab">Copy link</a>
                             </div>
                             <span class="case-stack-line">Markdown &middot; Shell &middot; MIT</span>
@@ -635,7 +637,7 @@
                 <article class="case-card case-card--compact" id="hocudaglasam">
                     <header class="case-card__header">
                         <div>
-                            <span class="status-tag">Archived &middot; Two 2026 Serbian elections</span>
+                            <span class="status-tag">Apache-2.0 &middot; Archived &middot; Two 2026 Serbian elections</span>
                             <h3>Korak do glasa</h3>
                             <p class="case-summary">Helped Serbians abroad generate their official overseas voter-registration request PDF inside the browser, using 221 mission/station entries (distinguishing public directory contacts from verified election addresses) and 16 follow-up email templates.</p>
                         </div>
@@ -648,7 +650,7 @@
                                 <a href="https://www.bbc.com/serbian/lat/srbija-52769005" target="_blank" rel="noopener noreferrer">BBC Serbian (2020) &#8599;</a>
                                 <a class="copy-link" href="#hocudaglasam" data-copy-link aria-label="Copy link to Korak do glasa">Copy link</a>
                             </div>
-                            <span class="case-stack-line">React &middot; Vite &middot; Client-side PDF &middot; PWA &middot; Fork of lvazic/glasanje</span>
+                            <span class="case-stack-line">React &middot; Vite &middot; Client-side PDF &middot; PWA &middot; Fork of lvazic/glasanje &middot; Apache-2.0</span>
                         </div>
                     </div>
                 </article>
@@ -673,7 +675,7 @@
                         <div>
                             <span class="status-tag">Google / YouTube &middot; 2015&ndash;2019</span>
                             <h3>Google Magellan: Export Business Line</h3>
-                            <p class="case-summary">Using 200+ advertiser interviews, I co-built Magellan and owned its payments-acceptance pillar: 7 global partners in two quarters, triage workflows, and training for 50+ sellers, cutting payments and partner onboarding blockers from 12&ndash;18 months to days or weeks. Grew into a scaled business line supporting tens of millions in revenue. Also prototyped APAC live-video solutions for YouTube and reorganized a 50+ person global ops team to support 2&times; more partners.</p>
+                            <p class="case-summary">Using 200+ advertiser interviews, I co-built Magellan and owned its payments-acceptance pillar: 7 global partners in two quarters, triage workflows, and training for 50+ sellers, cutting payments and partner onboarding blockers from 12&ndash;18 months to days or weeks. Grew into a scaled program accelerating tens of millions in export Google Ads spend in new markets where operational vendor hurdles slowed advertisers down. Also prototyped APAC live-video solutions for YouTube and reorganized a 50+ person global ops team to support 2&times; more partners.</p>
                         </div>
                     </header>
                     <div class="case-card__body">

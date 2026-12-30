@@ -58,7 +58,7 @@
     <rect x="0" y="0" width="340" height="4" fill="#111111"/>
     <text x="22" y="32" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#8A1C24">STEP 02</text>
     <text x="22" y="58" class="slab" font-size="21" font-weight="700" fill="#111111">Curated SQL layer</text>
-    <text x="22" y="79" class="sans" font-size="13" fill="#52524E">Analyst-verified query patterns</text>
+    <text x="22" y="79" class="sans" font-size="13" fill="#52524E">80&#8211;100 analyst-verified SQL patterns</text>
 
     <!-- SQL Code Block -->
     <rect x="20" y="102" width="300" height="172" fill="#1A1A18" stroke="#111111" stroke-width="1.5"/>

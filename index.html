@@ -105,14 +105,14 @@
                     <div class="front-lead-project">
                         <p class="press-kicker">Embedded execution &middot; Rapsodo (2023&ndash;Jun 2026)</p>
                         <h3>Rebuilt a broken data stack and shipped ~30-second self-serve SQL</h3>
-                        <p class="lead-summary">After the prior data team departed, pulling core metrics took 3&ndash;5 people 1&ndash;2 weeks by hand and US and Turkey teams waited days for one analyst in Singapore. I rebuilt the GCP platform across 16 business domains (3.5B+ rows) for daily refreshes, built Golf Genie (used weekly by C-level leadership, saving ~30 analyst hours a week with visible SQL and CSV/Excel export), and ended a failing support-AI contract to move to Zendesk (~30% of incoming tickets handled by AI by handoff, totaling hundreds of tickets).</p>
+                        <p class="lead-summary">After the prior data team departed, pulling core metrics took 3&ndash;5 people 1&ndash;2 weeks by hand and US and Turkey teams waited days for one analyst in Singapore. I personally architected and rebuilt the GCP platform across 16 business domains (3.5B+ rows) for daily refreshes, built Golf Genie (used weekly by C-level leadership, saving ~30 analyst hours a week; still running reliably after handoff), and ended a failing support-AI contract to move to Zendesk (~30% of incoming tickets &mdash; hundreds per week &mdash; fully resolved by AI by handoff).</p>
 
                         <figure class="photo-frame">
                             <button type="button" class="media-trigger" data-lightbox data-full="img/golf-genie-flow.svg" data-title="Golf Genie — Sanitized Flow Reconstruction" data-caption="Illustrative architecture diagram using synthetic figures. Out-of-scope questions route back to an analyst instead of guessing SQL; supported questions return visible SQL and CSV/Excel exports.">
                                 <img src="img/golf-genie-flow.svg" alt="Sanitized Golf Genie flow reconstruction showing plain-English question intake, out-of-scope refusal, curated BigQuery SQL layer, and ~30-second answer table with View SQL and Export CSV/Excel actions." width="1200" height="540">
                             </button>
                         </figure>
-                        <p class="photo-caption">Sanitized flow reconstruction using synthetic figures. Showing the generated SQL and refusing out-of-scope questions let teams verify numbers directly.</p>
+                        <p class="photo-caption">Sanitized flow reconstruction using synthetic figures. Generic LLM SQL guessed textbook schemas and got company metrics wrong; encoding 80&ndash;100 analyst-verified queries, showing the SQL, and refusing out-of-scope questions kept it running reliably after handoff.</p>
                         <div class="inline-links">
                             <a href="artifacts.html#group-rapsodo">Read the company cases &rarr;</a>
                             <a href="artifacts.html#golf-genie">Golf Genie &rarr;</a>
@@ -129,11 +129,11 @@
                         <ul class="rapsodo-compact">
                             <li>
                                 <strong>Aspire (2022&ndash;23) &mdash; 3&times; onboarding &amp; KYC capacity</strong>
-                                Tripled throughput across a 40-person regulated fintech team without adding headcount; cut failed verifications 30% and non-English onboarding time ~50%.
+                                Tripled throughput in 6 weeks across a 40-person regulated fintech team without adding headcount; cut failed verifications 30% and non-English onboarding time ~50%.
                             </li>
                             <li>
                                 <strong>Google &amp; Sama (2015&ndash;22) &mdash; New business lines</strong>
-                                Co-built Google Magellan from 200+ interviews (payments pillar: 7 global partners, tens of millions supported); co-founded Sama ($1.1M pre-seed, 45-second WhatsApp KYC/CV workflow).
+                                Co-built Google Magellan from 200+ interviews (payments pillar: 7 global partners, accelerating tens of millions in export Google Ads spend); co-founded Sama ($1.1M pre-seed, 45-second WhatsApp KYC/CV workflow).
                             </li>
                             <li>
                                 <strong>McKinsey (2008&ndash;15) &mdash; Operational tools</strong>
@@ -169,7 +169,7 @@
                     <div>
                         <p class="press-kicker">Inspectable public code &middot; 2025&ndash;2026</p>
                         <h2>Recent software I've built</h2>
-                        <p class="section-disclosure">I came to software engineering through operations and product &mdash; returning to hands-on coding at Rapsodo and building with AI coding assistants. I own the problem framing, architecture, review, and verification; the code, <a href="https://github.com/vokativ/prepisi/blob/main/docs/PROJECT_STATUS.md" target="_blank" rel="noopener noreferrer">test records</a>, and known bugs are public.</p>
+                        <p class="section-disclosure">I came to software engineering through operations and product &mdash; personally building Rapsodo's GCP data platform and internal tools, and now shipping software hands-on with AI coding assistants. I own the problem framing, architecture, review, and verification; the code, <a href="https://github.com/vokativ/prepisi/blob/main/docs/PROJECT_STATUS.md" target="_blank" rel="noopener noreferrer">test records</a>, and known bugs are public.</p>
                     </div>
                     <a class="section-link" href="artifacts.html#group-built">All shipped software &rarr;</a>
                 </div>
@@ -286,13 +286,13 @@
                     <ul class="press-directory" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 36px;">
                         <li>
                             <a href="artifacts.html#spellweaver">
-                                <strong>Spellweaver <span>Run locally &middot; ~2 min estimate</span></strong>
+                                <strong>Spellweaver <span>GPL-3.0 &middot; Run locally</span></strong>
                                 <p>Browser game teaching prompting without buzzwords: forget to say what to protect and your spell cracks the lanterns beside the dummy.</p>
                             </a>
                         </li>
                         <li>
                             <a href="artifacts.html#omp-model-roles">
-                                <strong>omp-model-roles <span>Multi-provider routing &middot; 7 logins</span></strong>
+                                <strong>omp-model-roles <span>GPL-3.0 &middot; 7 logins &middot; 15 roles</span></strong>
                                 <p>Oh My Pi routing config backed by a 2,263-transcript usage study and owner-machine probes.</p>
                             </a>
                         </li>
@@ -310,7 +310,7 @@
                         </li>
                         <li>
                             <a href="artifacts.html#hocudaglasam">
-                                <strong>Korak do glasa <span>2026 &middot; Archived</span></strong>
+                                <strong>Korak do glasa <span>Apache-2.0 &middot; 2026 &middot; Archived</span></strong>
                                 <p>Ran for Serbia's 2026 parliamentary and presidential elections, filling overseas voter forms on-device; retired Oct 25 and Dec 7.</p>
                             </a>
                         </li>
@@ -339,7 +339,7 @@
                             </div>
                             <p class="chronicle-org">Vulcanus Holdings, Inc.</p>
                             <ul>
-                                <li>Shipped <a href="artifacts.html#sminarium">Sminarium</a> (Google Play, AGPL-3.0) and <a href="artifacts.html#reelbrief">ReelBrief</a> (Windows Microsoft Store, macOS DMG, unsigned Arch preview), plus <a href="artifacts.html#adiufant">Adiufant</a> (started as a side project in early 2025 while at Rapsodo) and <a href="artifacts.html#prepisi">Prepiši</a>.</li>
+                                <li>Shipped <a href="artifacts.html#sminarium">Sminarium</a> (Google Play, AGPL-3.0) and <a href="artifacts.html#adiufant">Adiufant</a> (App Store &amp; Google Play; started as a side project in early 2025 while at Rapsodo) under Vulcanus, alongside free personal open-source releases including <a href="artifacts.html#reelbrief">ReelBrief</a> (Windows Microsoft Store, macOS DMG, unsigned Arch preview) and <a href="artifacts.html#prepisi">Prepiši</a>.</li>
                                 <li>Built and published <a href="artifacts.html#redmart-grocery">RedMart Grocery Cart Helper</a>, <a href="artifacts.html#spellweaver">Spellweaver</a>, <a href="artifacts.html#omp-model-roles">omp-model-roles</a>, <a href="artifacts.html#tern-file-paste">tern-file-paste</a>, and <a href="artifacts.html#premise-lab">The Premise Lab</a>; rebuilt <a href="artifacts.html#hocudaglasam">Korak do glasa</a> for two 2026 Serbian elections.</li>
                             </ul>
                         </article>
@@ -351,9 +351,9 @@
                             </div>
                             <p class="chronicle-org">Rapsodo</p>
                             <ul>
-                                <li>Rebuilt the GCP platform across 16 domains and 3.5B+ rows (BigQuery, Dataform, Airflow, Superset, Terraform) after the prior data team departed, replacing 1&ndash;2 week manual metric pulls with daily self-serve reporting.</li>
-                                <li>Built <a href="artifacts.html#golf-genie">Golf Genie</a> (~30s plain-English SQL with export, used weekly by C-level leadership and saving ~30 analyst hours/week) and Shopify/NetSuite SKU controls across 1,100 historical SKUs.</li>
-                                <li>Ended a failing support-AI contract, migrated to Zendesk with a new partner (hundreds of tickets, roughly 30% of incoming volume, handled by AI by handoff), and moved Superset onto Kubernetes &mdash; cut stale API keys 5&times; while moving 100+ users onto M365 SSO without downtime.</li>
+                                <li>Personally architected and rebuilt the GCP platform across 16 domains and 3.5B+ rows (BigQuery, Dataform, Airflow, Superset, Terraform) after the prior data team departed, replacing 1&ndash;2 week manual metric pulls with daily self-serve reporting.</li>
+                                <li>Built <a href="artifacts.html#golf-genie">Golf Genie</a> (~30s plain-English SQL over 80&ndash;100 analyst-verified queries, used weekly by C-level leadership and saving ~30 analyst hours/week) and Shopify/NetSuite SKU controls across 1,100 historical SKUs.</li>
+                                <li>Ended a failing support-AI contract, migrated to Zendesk with a new partner (hundreds of tickets per week, roughly 30% of incoming volume, fully resolved by AI by handoff), and moved Superset onto Kubernetes &mdash; cut stale API keys 5&times; while moving 100+ users onto M365 SSO without downtime.</li>
                             </ul>
                         </article>
 
@@ -364,7 +364,7 @@
                             </div>
                             <p class="chronicle-org">Aspire Financial Technologies</p>
                             <ul>
-                                <li>Scaled onboarding and KYC capacity 3&times; across a 40-person regulated fintech team without adding headcount; cut failed first-try verifications 30% and non-English onboarding time ~50%.</li>
+                                <li>Scaled onboarding and KYC capacity 3&times; in 6 weeks across a 40-person regulated fintech team without adding headcount; cut failed first-try verifications 30% and non-English onboarding time ~50%.</li>
                                 <li>Integrated Indonesia banking and KYC partners, launching months ahead of plan.</li>
                             </ul>
                         </article>
@@ -376,7 +376,7 @@
                             </div>
                             <p class="chronicle-org">Sama / Opportunity Labs</p>
                             <ul>
-                                <li>Raised $1.1M pre-seed for ethical migrant-worker recruitment; built a Messenger prototype in one day (500 customers in 12 hours) and a 45-second WhatsApp KYC/CV workflow.</li>
+                                <li>Raised $1.1M pre-seed for ethical migrant-worker recruitment; built a no-code Messenger prototype in one day (500 job-seeking worker sign-ups in 12 hours) and a 45-second WhatsApp KYC/CV workflow.</li>
                                 <li>Licensed simultaneously in India, Pakistan, and Singapore, with operations spanning the Middle East and Bangladesh.</li>
                             </ul>
                         </article>
@@ -388,7 +388,7 @@
                             </div>
                             <p class="chronicle-org">Google / YouTube</p>
                             <ul>
-                                <li>Co-built <a href="artifacts.html#google-magellan">Google Magellan</a> from 200+ interviews to tens of millions in supported revenue; owned payments acceptance (7 global partners, 50+ sellers trained).</li>
+                                <li>Co-built <a href="artifacts.html#google-magellan">Google Magellan</a> from 200+ interviews to accelerate tens of millions in export Google Ads spend; owned payments acceptance (7 global partners, 50+ sellers trained).</li>
                                 <li>Prototyped APAC live-video solutions and reorganized a 50+ person global ops team to support 2&times; more partners.</li>
                             </ul>
                         </article>
