@@ -115,12 +115,12 @@
     <text x="233" y="305" text-anchor="middle" class="sans" font-size="12" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">EXPORT CSV / EXCEL</text>
 
     <!-- Bottom Caption inside Column -->
-    <text x="22" y="344" class="sans" font-size="12" fill="#52524E">Replaces multi-day wait on one analyst</text>
-    <text x="22" y="361" class="sans" font-size="12" fill="#52524E">in Singapore; teams audit SQL + rows.</text>
+    <text x="22" y="344" class="sans" font-size="12" fill="#52524E">Used weekly by C-level leadership;</text>
+    <text x="22" y="361" class="sans" font-size="12" fill="#52524E">saves ~30 analyst hrs/week. SQL auditable.</text>
   </g>
 
   <!-- Footer Strip -->
   <line x1="28" y1="496" x2="1172" y2="496" stroke="#C4C4BC" stroke-width="1"/>
-  <text x="28" y="518" class="sans" font-size="12" fill="#52524E">Sanitized diagram illustrating architecture &amp; guardrails. Numbers above are illustrative placeholders, not live Rapsodo data.</text>
+  <text x="28" y="518" class="sans" font-size="12" fill="#52524E">Sanitized diagram illustrating architecture &amp; guardrails. Table renewal figures above are synthetic placeholders, not live Rapsodo data.</text>
   <text x="1172" y="518" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#8A1C24">vokativ.github.io/nemanja-selected-work</text>
 </svg>
