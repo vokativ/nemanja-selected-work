@@ -598,6 +598,26 @@ code {
     margin-bottom: 12px;
 }
 
+.front-lead-project .lead-bullets {
+    margin: 0 0 14px;
+    padding-left: 18px;
+    font-size: 0.91rem;
+    line-height: 1.5;
+    color: var(--ink-2);
+}
+
+.front-lead-project .lead-bullets li {
+    margin-bottom: 5px;
+}
+
+.front-lead-project .lead-bullets li:last-child {
+    margin-bottom: 0;
+}
+
+.front-lead-project .lead-bullets strong {
+    color: var(--ink);
+}
+
 .front-rail {
     border-left: 1px solid var(--rule);
     padding-left: 28px;

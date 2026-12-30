@@ -125,7 +125,7 @@
                         <div>
                             <span class="status-tag">Sanitized &middot; Platform Rebuild</span>
                             <h3>Company Data + AI Platform</h3>
-                            <p class="case-summary">The prior data team had left, jobs were brittle, and core numbers took 1&ndash;2 weeks and 3&ndash;5 people to assemble. I personally architected and rebuilt the stack on GCP so leadership, finance, product, and support got daily self-serve reporting across 16 domains.</p>
+                            <p class="case-summary">The prior data team had left, jobs were brittle, and core numbers took 1&ndash;2 weeks and 3&ndash;5 people to assemble. I built and owned the replacement stack on GCP so leadership, finance, product, and support got daily self-serve reporting across 16 domains.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
@@ -183,8 +183,8 @@
                             <p class="photo-caption">Sanitized flow reconstruction with synthetic figures. Click to enlarge.</p>
                         </div>
                         <div class="case-main">
-                            <p>I personally architected and built Golf Genie with FastAPI and Gemini on Cloud Run over curated BigQuery datasets. Questions outside curated patterns were refused and routed back to the analyst instead of guessing SQL; supported answers displayed the exact SQL and exported raw rows for audit.</p>
-                            <p class="case-caveat"><strong>What broke first &amp; why it lasted:</strong> Generic LLM SQL looked plausible and gave wrong answers. Years of team turnover across Shopify, Stripe, and internal engineering tables meant real business definitions did not match textbook schemas. After the first demo, I sat with our analyst, mapped the recurring weekly and quarterly leadership questions (~90% of analyst demand), and encoded 80&ndash;100 verified SQL queries built over the prior 18 months as grounding examples. Six months after my June 2026 handoff, my former manager confirmed the setup is still running reliably.</p>
+                            <p>Built Golf Genie end to end with FastAPI and Gemini on Cloud Run over curated BigQuery datasets. Questions outside curated patterns were refused and routed back to the analyst instead of guessing SQL; supported answers displayed the exact SQL and exported raw rows for audit.</p>
+                            <p class="case-caveat"><strong>What broke first &amp; why it lasted:</strong> Generic LLM SQL looked plausible and gave wrong answers. Years of team turnover across Shopify, Stripe, and internal engineering tables meant real business definitions did not match textbook schemas. After the first demo, I sat with our analyst, mapped the recurring weekly and quarterly leadership questions (~90% of analyst demand), and encoded 80&ndash;100 verified SQL queries built over the prior 18 months as grounding examples. To verify accuracy, we checked outputs head-to-head against the analyst's own SQL across varied parameters, then built a repeatable pass/fail test set using a smaller LLM to generate paraphrased question variations and verify returned outputs. Six months after my June 2026 handoff, my former manager confirmed the setup is still running reliably.</p>
                             <div class="case-action-links">
                                 <a class="copy-link" href="#golf-genie" data-copy-link aria-label="Copy link to Golf Genie">Copy link</a>
                             </div>
@@ -199,7 +199,7 @@
                         <div>
                             <span class="status-tag">Sanitized &middot; Vendor &amp; Workflow Reset</span>
                             <h3>Customer Support AI Reset</h3>
-                            <p class="case-summary">A substantial support-AI contract had been bought without the workflow or training work to make it perform. I ended the contract, moved support from Salesforce views to Zendesk with a new partner, and sent Product a weekly summary of what customers reported across tickets, emails, and call transcripts.</p>
+                            <p class="case-summary">The prior support-AI vendor reported ~17% resolution, but its rigid flows often closed cases without solving the underlying issue, creating follow-up tickets for the team. I ended the contract, moved support from Salesforce views to Zendesk with a new partner, and sent Product a weekly summary of what customers reported across tickets, emails, and call transcripts.</p>
                         </div>
                     </header>
                     <div class="case-card__body">
@@ -214,7 +214,7 @@
                             <div class="artifact-outcome">
                                 <h4>At handoff</h4>
                                 <ul class="outcome-points">
-                                    <li><strong>~30% of incoming tickets</strong><span>Hundreds of tickets per week fully resolved by AI after migrating to Zendesk with a new partner.</span></li>
+                                    <li><strong>~17% &rarr; ~30% full resolution</strong><span>Replaced a rigid vendor with heavy follow-up rework; hundreds of tickets per week fully resolved by AI on Zendesk by handoff.</span></li>
                                     <li><strong>Human escalation</strong><span>Unknown or ambiguous questions went to trained agents.</span></li>
                                     <li><strong>Weekly issue summary</strong><span>Classified tickets, emails, and calls fed roadmap triage.</span></li>
                                 </ul>
