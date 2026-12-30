@@ -673,7 +673,7 @@ code {
     gap: 12px;
 }
 
-.eng-list li {
+.eng-list > li {
     padding-bottom: 12px;
     border-bottom: 1px dotted var(--rule-dotted);
     font-size: 0.88rem;
@@ -681,12 +681,12 @@ code {
     color: var(--ink-2);
 }
 
-.eng-list li:last-child {
+.eng-list > li:last-child {
     padding-bottom: 0;
     border-bottom: 0;
 }
 
-.eng-list strong {
+.eng-list > li > strong {
     display: block;
     font-family: var(--font-slab);
     font-size: 1rem;
@@ -701,6 +701,33 @@ code {
     font-weight: 800;
     letter-spacing: 0.06em;
     text-transform: uppercase;
+}
+
+.eng-steps {
+    margin: 8px 0 6px;
+    padding-left: 16px;
+    list-style: disc;
+    display: grid;
+    gap: 4px;
+    font-size: 0.83rem;
+    line-height: 1.44;
+    color: var(--ink-2);
+}
+
+.eng-steps strong {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.eng-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin-top: 6px;
+}
+
+.eng-links a {
+    margin-top: 0;
 }
 
 /* Dotted Press Ledger */
